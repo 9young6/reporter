@@ -1,0 +1,100 @@
+charts:
+  chart_1_1:
+    description: 系统状态总览
+    title: 系统状态总览
+    type: image
+  chart_2_1:
+    description: 24小时CPU使用率趋势
+    title: 24小时CPU使用率趋势
+    type: image
+  chart_3_1:
+    description: 各服务器内存使用率
+    title: 各服务器内存使用率
+    type: image
+  chart_4_1:
+    description: 磁盘空间分配
+    title: 磁盘空间分配
+    type: image
+  chart_5_1:
+    description: 一周网络流量趋势
+    title: 一周网络流量趋势
+    type: image
+report:
+  author: IT运维部 - 监控小组
+  created_at: '2025-05-27 19:09:47'
+  title: 系统性能监控报告
+  version: '1.0'
+sections:
+- charts:
+  - chart_1_1
+  content: 本报告对2024年5月份系统性能进行全面分析，涵盖CPU、内存、磁盘和网络等关键指标。监控期间系统整体运行稳定，各项指标均在正常范围内。
+  subsections: []
+  tables: []
+  title: 1. 系统概述
+- charts:
+  - chart_2_1
+  content: 'CPU使用率监控显示，系统在过去24小时内运行平稳。业务高峰期（10:00-18:00）CPU使用率适度上升，最高达到82%，仍在安全范围内。
+
+    分析结果：
+
+    • 平均CPU使用率：62%
+
+    • 峰值CPU使用率：82%（14:00）
+
+    • 最低CPU使用率：45%（02:00）
+
+    • 建议：当前CPU资源充足，无需扩容'
+  subsections: []
+  tables: []
+  title: 2. CPU性能分析
+- charts:
+  - chart_3_1
+  content: 各服务器内存使用情况差异明显。数据库服务器负载较高，达到85%；文件服务器负载最低，仅38%。总体内存资源配置合理。
+  subsections: []
+  tables:
+  - table_1
+  title: 3. 内存性能分析
+- charts:
+  - chart_4_1
+  content: 磁盘空间使用分析显示，用户数据占用最多，达到35%；系统文件和应用程序分别占用25%和30%；日志文件占用10%。存储空间配置基本合理。
+  subsections: []
+  tables: []
+  title: 4. 存储空间分析
+- charts:
+  - chart_5_1
+  content: 网络流量监控显示，过去一周网络使用稳定增长。入站流量平均132GB/天，出站流量平均114GB/天。网络带宽使用率适中，无阻塞现象。
+  subsections: []
+  tables: []
+  title: 5. 网络性能分析
+- charts: []
+  content: 基于本次监控分析，系统整体运行良好，但仍有优化空间：
+  subsections:
+  - charts: []
+    content: '1. 数据库服务器内存使用率偏高（85%），建议关注
+
+      2. 业务高峰期CPU使用率波动较大，需要负载均衡优化
+
+      3. 日志文件清理策略需要完善，避免占用过多存储空间'
+    subsections: []
+    tables: []
+    title: 6.1 发现的问题
+  - charts: []
+    content: '1. 考虑为数据库服务器增加内存配置
+
+      2. 实施更智能的负载均衡策略
+
+      3. 建立自动化日志清理机制
+
+      4. 设置更精细的监控阈值和告警规则'
+    subsections: []
+    tables: []
+    title: 6.2 优化建议
+  tables: []
+  title: 6. 问题与建议
+tables:
+  table_1:
+    columns:
+    - 列1
+    - 列2
+    - 列3
+    title: 内存使用详情

@@ -1,0 +1,207 @@
+metadata:
+  date: '2022-11-09'
+  description: 空间站应用有效载荷通用设计要求文档
+  document_id: GB/T 42044—2022
+  title: 空间站应用有效载荷通用设计要求
+  version: '1.0'
+report_order:
+- '&id1':
+    content: ''
+    level: 0
+    title: 空间站应用有效载荷通用设计要求
+    type: title
+- section:
+  - '*': id1
+  - enable_polishing: true
+    text: '通用报告文档模板 适用于各类专业报告和技术文档 作者: 文档处理系统 日期: 2023年12月31日'
+- '&id2':
+    content: ''
+    level: 1
+    title: 1 文本格式示例
+    type: title
+- section:
+  - '*': id2
+  - enable_polishing: true
+    text: '这是一个普通段落,展示默认的文本格式.文档使用Times New Roman字体,12pt字号,并使用标准行距. 下面展示不同的文本格式: 这段文字包含
+      粗体文本、斜体文本 和 带下划线的文本. 这段文字包含不同颜色: 红色、绿色 和 蓝色. 这段文字包含不同大小: 小号文本、标准文本 和 大号文本. 下面是一个引用样式的文本段落:
+      这是一段引用文本,使用斜体和缩进来区分普通文本.引用通常用于表示从其他来源引用的内容或者特别需要强调的部分. 下面是一个代码样式的文本段落: def hello_world():
+      print("Hello, World!") return True'
+- '&id3':
+    content: ''
+    level: 2
+    title: 1.1 多段落文本
+    type: title
+- section:
+  - '*': id3
+  - enable_polishing: true
+    text: 这是第一段.这段文字主要用来测试多段落的情况.段落是文档的基本结构单位,每个段落可以有自己的样式和格式. 这是第二段.在文档中添加多个段落可以使内容结构更清晰,便于阅读和理解.
+      这是第三段.通过适当的段落划分,可以让文档内容更有条理性,同时也符合写作规范.
+- '&id4':
+    content: ''
+    level: 1
+    title: 2 列表示例
+    type: title
+- section:
+  - '*': id4
+- '&id5':
+    content: ''
+    level: 2
+    title: 2.1 无序列表
+    type: title
+- section:
+  - '*': id5
+  - enable_polishing: true
+    text: '以下是无序列表示例: • 苹果 • 香蕉 • 橙子 • 葡萄'
+- '&id6':
+    content: ''
+    level: 2
+    title: 2.2 有序列表
+    type: title
+- section:
+  - '*': id6
+  - enable_polishing: true
+    text: '以下是有序列表示例: 1. 第一步:准备材料 2. 第二步:混合材料 3. 第三步:烹饪 4. 第四步:装盘上菜'
+- '&id7':
+    content: ''
+    level: 2
+    title: 2.3 多级列表
+    type: title
+- section:
+  - '*': id7
+  - enable_polishing: true
+    text: '以下是多级列表示例: 1. 第一章 第一节 i. 小节一 ii. 小节二 第二节 2. 第二章 第一节 第二节'
+- '&id8':
+    content: ''
+    level: 1
+    title: 3 表格示例
+    type: title
+- section:
+  - '*': id8
+- '&id9':
+    content: ''
+    level: 2
+    title: 3.1 简单表格
+    type: title
+- section:
+  - '*': id9
+  - enable_polishing: true
+    text: '以下是一个简单的表格示例: 表3-1 人员信息表'
+- '&id10':
+    content: ''
+    level: 2
+    title: 3.2 复杂表格
+    type: title
+- section:
+  - '*': id10
+  - enable_polishing: true
+    text: '以下是一个更复杂的表格示例,包含合并单元格和格式化内容: 表3-2 季度财务报表'
+- '&id11':
+    content: ''
+    level: 1
+    title: 4 章节结构示例
+    type: title
+- section:
+  - '*': id11
+- '&id12':
+    content: ''
+    level: 2
+    title: 4.1 二级标题示例
+    type: title
+- section:
+  - '*': id12
+- '&id13':
+    content: ''
+    level: 3
+    title: 4.1.1 三级标题示例
+    type: title
+- section:
+  - '*': id13
+- '&id14':
+    content: ''
+    level: 4
+    title: 4.1.1.1 四级标题示例
+    type: title
+- section:
+  - '*': id14
+- '&id15':
+    content: ''
+    level: 2
+    title: 4.2 另一个二级标题
+    type: title
+- section:
+  - '*': id15
+- '&id16':
+    content: ''
+    level: 1
+    title: 5 特殊元素示例
+    type: title
+- section:
+  - '*': id16
+  - enable_polishing: true
+    text: '下面是一个分隔线示例: __________________________________________________ 文档中通常会包含页眉和页脚,用于显示文档标题、页码、日期等信息.
+      文档中可以包含超链接,例如: 点击访问 Python官网. 文档中可以添加脚注来提供额外信息或引用来源.'
+- '&id17':
+    content: ''
+    level: 1
+    title: 6 结论
+    type: title
+- section:
+  - '*': id17
+- '&id18':
+    content: ''
+    level: 1
+    title: 附录A:参考资料
+    type: title
+- section:
+  - '*': id18
+  - enable_polishing: true
+    text: 1. 专业报告写作指南 2. Python-docx库文档 3. 文档格式规范
+- data:
+  - - 张三
+    - '25'
+    - 工程师
+  - - 李四
+    - '30'
+    - 设计师
+  - - 王五
+    - '35'
+    - 医生
+  description: 文档中的表格 1
+  headers:
+  - 姓名
+  - 年龄
+  - 职业
+  table_type: direct_data
+  title: 表1
+  type: table
+- data:
+  - - 销售额
+    - ￥10,000
+    - ￥12,500
+    - ￥15,000
+    - ￥20,000
+  - - 成本
+    - ￥6,000
+    - ￥7,500
+    - ￥9,000
+    - ￥12,000
+  - - 利润
+    - ￥4,000
+    - ￥5,000
+    - ￥6,000
+    - ￥8,000
+  - - 利润率
+    - 40%
+    - 40%
+    - 40%
+    - 40%
+  description: 文档中的表格 2
+  headers:
+  - 季度
+  - 第一季度
+  - 第二季度
+  - 第三季度
+  - 第四季度
+  table_type: direct_data
+  title: 表2
+  type: table

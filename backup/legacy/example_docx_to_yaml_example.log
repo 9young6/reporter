@@ -1,0 +1,8 @@
+2025-05-28 15:55:09,254 - core.docx_to_yaml_parser - INFO - 开始解析文档: examples/sample_performance_report.docx
+2025-05-28 15:55:09,284 - core.docx_to_yaml_parser - INFO - YAML配置已保存到: examples/sample_performance_report_basic.yaml
+2025-05-28 15:55:09,285 - core.docx_to_yaml_parser - INFO - 开始解析文档: examples/sample_performance_report.docx
+2025-05-28 15:55:09,315 - core.docx_to_yaml_parser - INFO - 增强YAML模板已生成: examples/sample_performance_report_enhanced.yaml
+2025-05-28 15:55:09,385 - core.docx_to_yaml_parser - INFO - 开始解析文档: examples/sample_network_report.docx
+2025-05-28 15:55:09,426 - core.docx_to_yaml_parser - INFO - YAML配置已保存到: examples/sample_network_report_basic.yaml
+2025-05-28 15:55:09,427 - core.docx_to_yaml_parser - INFO - 开始解析文档: examples/sample_network_report.docx
+2025-05-28 15:55:09,470 - core.docx_to_yaml_parser - INFO - 增强YAML模板已生成: examples/sample_network_report_enhanced.yaml

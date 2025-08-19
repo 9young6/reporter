@@ -1,0 +1,261 @@
+metadata:
+  author: DOCX转换测试系统
+  created: '2013-12-23T23:15:00'
+  modified: '2013-12-23T23:15:00'
+  revision: 1
+  title: 标准文档模板
+sections:
+- clean_title: 目录
+  content:
+  - text: (这里将显示自动生成的目录)
+    type: paragraph
+  level: 1
+  title: 目录
+- clean_title: 文本格式示例
+  content:
+  - text: 这是一个普通段落，展示默认的文本格式。文档使用Times New Roman字体，12pt字号，并使用标准行距。
+    type: paragraph
+  - text: 下面展示不同的文本格式：
+    type: paragraph
+  - text: 这段文字包含 粗体文本、斜体文本 和 带下划线的文本。
+    type: paragraph
+  - text: '这段文字包含不同颜色: 红色、绿色 和 蓝色。'
+    type: paragraph
+  - text: '这段文字包含不同大小: 小号文本、标准文本 和 大号文本。'
+    type: paragraph
+  - text: 下面是一个引用样式的文本段落：
+    type: paragraph
+  - style: Quote
+    text: 这是一段引用文本，使用斜体和缩进来区分普通文本。引用通常用于表示从其他来源引用的内容或者特别需要强调的部分。
+    type: paragraph
+  - text: 下面是一个代码样式的文本段落：
+    type: paragraph
+  - style: Code
+    text: "def hello_world():\n    print(\"Hello, World!\")\n    return True"
+    type: paragraph
+  level: 1
+  number: '1'
+  subsections:
+  - clean_title: 多段落文本
+    content:
+    - text: 这是第一段。这段文字主要用来测试多段落的情况。段落是文档的基本结构单位，每个段落可以有自己的样式和格式。
+      type: paragraph
+    - text: 这是第二段。在文档中添加多个段落可以使内容结构更清晰，便于阅读和理解。
+      type: paragraph
+    - text: 这是第三段。通过适当的段落划分，可以让文档内容更有条理性，同时也符合写作规范。
+      type: paragraph
+    level: 2
+    number: '1.1'
+    title: 1.1 多段落文本
+  title: 1 文本格式示例
+- clean_title: 列表示例
+  level: 1
+  number: '2'
+  subsections:
+  - clean_title: 无序列表
+    content:
+    - text: 以下是无序列表示例：
+      type: paragraph
+    - style: List Bullet
+      text: • 苹果
+      type: paragraph
+    - style: List Bullet
+      text: • 香蕉
+      type: paragraph
+    - style: List Bullet
+      text: • 橙子
+      type: paragraph
+    - style: List Bullet
+      text: • 葡萄
+      type: paragraph
+    level: 2
+    number: '2.1'
+    title: 2.1 无序列表
+  - clean_title: 有序列表
+    content:
+    - text: 以下是有序列表示例：
+      type: paragraph
+    - style: List Number
+      text: 1. 第一步：准备材料
+      type: paragraph
+    - style: List Number
+      text: 2. 第二步：混合材料
+      type: paragraph
+    - style: List Number
+      text: 3. 第三步：烹饪
+      type: paragraph
+    - style: List Number
+      text: 4. 第四步：装盘上菜
+      type: paragraph
+    level: 2
+    number: '2.2'
+    title: 2.2 有序列表
+  - clean_title: 多级列表
+    content:
+    - text: 以下是多级列表示例：
+      type: paragraph
+    - style: List Number
+      text: 1. 第一章
+      type: paragraph
+    - style: List Bullet 2
+      text: a) 第一节
+      type: list_item
+    - style: List Bullet 3
+      text: i. 小节一
+      type: paragraph
+    - style: List Bullet 3
+      text: ii. 小节二
+      type: paragraph
+    - style: List Bullet 2
+      text: b) 第二节
+      type: list_item
+    - style: List Number
+      text: 2. 第二章
+      type: paragraph
+    - style: List Bullet 2
+      text: a) 第一节
+      type: list_item
+    - style: List Bullet 2
+      text: b) 第二节
+      type: list_item
+    level: 2
+    number: '2.3'
+    title: 2.3 多级列表
+  title: 2 列表示例
+- clean_title: 表格示例
+  level: 1
+  number: '3'
+  subsections:
+  - clean_title: 简单表格
+    content:
+    - text: 以下是一个简单的表格示例：
+      type: paragraph
+    - text: 表3-1 人员信息表
+      type: paragraph
+    level: 2
+    number: '3.1'
+    title: 3.1 简单表格
+  - clean_title: 复杂表格
+    content:
+    - text: 以下是一个更复杂的表格示例，包含合并单元格和格式化内容：
+      type: paragraph
+    - text: 表3-2 季度财务报表
+      type: paragraph
+    level: 2
+    number: '3.2'
+    title: 3.2 复杂表格
+  title: 3 表格示例
+- clean_title: 章节结构示例
+  content:
+  - text: 本章展示不同级别的标题和章节结构。
+    type: paragraph
+  level: 1
+  number: '4'
+  subsections:
+  - clean_title: 二级标题示例
+    content:
+    - text: 这是二级标题下的内容。二级标题通常用于划分一级标题下的主要部分。每个二级标题应该包含相关的内容，形成文档的层次结构。
+      type: paragraph
+    level: 2
+    number: '4.1'
+    subsections:
+    - clean_title: 三级标题示例
+      content:
+      - text: 这是四级标题下的内容。四级标题用于非常详细的内容分类，通常在复杂文档中使用。
+        type: paragraph
+      level: 3
+      number: 4.1.1
+      title: 4.1.1 三级标题示例
+    title: 4.1 二级标题示例
+  - clean_title: 另一个二级标题
+    content:
+    - text: 这是另一个二级标题下的内容。通过使用不同级别的标题，可以创建清晰的文档结构，便于导航和阅读。
+      type: paragraph
+    level: 2
+    number: '4.2'
+    title: 4.2 另一个二级标题
+  title: 4 章节结构示例
+- clean_title: 特殊元素示例
+  content:
+  - text: 下面是一个分隔线示例：
+    type: paragraph
+  - text: __________________________________________________
+    type: paragraph
+  - text: 文档中通常会包含页眉和页脚，用于显示文档标题、页码、日期等信息。
+    type: paragraph
+  - text: 文档中可以包含超链接，例如：
+    type: paragraph
+  - text: 点击访问 Python官网。
+    type: paragraph
+  - text: 文档中可以添加脚注来提供额外信息或引用来源。
+    type: paragraph
+  level: 1
+  number: '5'
+  title: 5 特殊元素示例
+- clean_title: 结论
+  content:
+  - text: 本文档展示了DOCX文档中可能包含的各种元素和格式，包括标题、段落、列表、表格等。这些元素将用于测试DOCX到YAML到DOCX的转换过程，验证转换的准确性和完整性。
+    type: paragraph
+  level: 1
+  number: '6'
+  title: 6 结论
+- clean_title: 附录A：参考资料
+  content:
+  - text: 1. Microsoft Word文档格式规范
+    type: paragraph
+  - text: 2. Python-docx库文档
+    type: paragraph
+  - text: 3. YAML格式规范
+    type: paragraph
+  level: 1
+  title: 附录A：参考资料
+tables:
+- caption: 表1
+  column_count: 3
+  header:
+  - 姓名
+  - 年龄
+  - 职业
+  index: 0
+  row_count: 4
+  rows:
+  - - 张三
+    - '25'
+    - 工程师
+  - - 李四
+    - '30'
+    - 设计师
+  - - 王五
+    - '35'
+    - 医生
+- caption: 表2
+  column_count: 5
+  header:
+  - 季度
+  - 第一季度
+  - 第二季度
+  - 第三季度
+  - 第四季度
+  index: 1
+  row_count: 5
+  rows:
+  - - 销售额
+    - ￥10,000
+    - ￥12,500
+    - ￥15,000
+    - ￥20,000
+  - - 成本
+    - ￥6,000
+    - ￥7,500
+    - ￥9,000
+    - ￥12,000
+  - - 利润
+    - ￥4,000
+    - ￥5,000
+    - ￥6,000
+    - ￥8,000
+  - - 利润率
+    - 40%
+    - 40%
+    - 40%
+    - 40%

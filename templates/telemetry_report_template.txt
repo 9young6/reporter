@@ -1,0 +1,32 @@
+系统遥测数据分析报告
+
+{{ report_metadata.title }}
+生成时间：{{ report_metadata.generated_time }}
+分析周期：{{ report_metadata.period }}
+报告作者：{{ report_metadata.author }}
+
+{% for section in sections %}
+{{ section.title }}
+{% if section.content %}
+{{ section.content }}
+{% endif %}
+
+{% if section.text %}
+{{ section.text }}
+{% endif %}
+
+{% if section.table %}
+{{ section.table.title }}:
+{% for row in section.table.data %}
+{{ row | join(' | ') }}
+{% endfor %}
+{% endif %}
+
+{% if section.chart %}
+图表：{{ section.chart.title }}
+文件路径：{{ section.chart.image_path }}
+{% endif %}
+
+{% endfor %}
+
+------ 报告结束 ------

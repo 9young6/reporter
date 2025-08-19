@@ -1,0 +1,111 @@
+report_order:
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 网络设备巡检报告
+  type: title
+- enable_polishing: true
+  text: 报告生成时间：2024年5月15日
+- enable_polishing: true
+  text: 巡检时间范围：2024年5月1日 - 2024年5月14日
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 一、巡检概述
+  type: title
+- enable_polishing: true
+  text: 本次巡检涵盖核心交换机、路由器、防火墙等关键网络设备，重点监控设备运行状态、性能指标和安全事件。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 二、设备清单
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 三、性能分析
+  type: title
+- &id001
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.1 响应时间分析
+  type: title
+- section:
+  - *id001
+  - table:
+    - description: 遥测数据统计表 - 监控期间各设备响应时间统计，遥测代号NET_RTT_001至NET_RTT_004：...
+      end_time: '2024-05-14T23:59:59'
+      start_time: '2024-05-01T00:00:00'
+      telemetry_codes: TM001,TM002,TM003,NET_RTT_001,NET_BW_001
+      type: range_query
+- &id002
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.2 带宽使用分析
+  type: title
+- section:
+  - *id002
+  - enable_polishing: true
+    text: 各设备端口带宽使用情况（遥测代号：NET_BW_001-NET_BW_008）：
+  - enable_polishing: true
+    text: 图表2：网络带宽使用趋势图
+  - enable_polishing: true
+    text: '[此处应插入带宽使用趋势图表]'
+  - enable_polishing: true
+    text: 监控期间发现的故障和异常事件：
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 四、故障分析
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 五、优化建议
+  type: title
+- &id003
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 建议对Router-01进行深入检查，响应时间异常偏高。
+  type: title
+- section:
+  - *id003
+- &id004
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 增加对Core-SW-02端口状态的监控频率。
+  type: title
+- section:
+  - *id004
+- &id005
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 考虑升级FW-01的连接数限制配置。
+  type: title
+- section:
+  - *id005
+  - table:
+    - columns:
+      - 设备名称
+      - 设备类型
+      - IP地址
+      - 运行状态
+      condition: ''
+      description: 数据表格 - 表2
+      table_name: table_2
+      type: direct_query
+  - table:
+    - columns:
+      - 设备
+      - 平均响应时间(ms)
+      - 最大响应时间(ms)
+      - 最小响应时间(ms)
+      - 超时次数
+      condition: ''
+      description: 数据表格 - 表3
+      table_name: table_3
+      type: direct_query
+  - table:
+    - columns:
+      - 时间
+      - 设备
+      - 故障类型
+      - 处理状态
+      condition: ''
+      description: 数据表格 - 表4
+      table_name: table_4
+      type: direct_query

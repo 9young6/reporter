@@ -1,0 +1,150 @@
+charts:
+  cpu_trend_chart:
+    description: '{cpu_chart_description}'
+    image_variable: cpu_usage_image
+    title: CPU使用率趋势
+    type: line
+    x_label: 时间
+    y_label: 使用率(%)
+  disk_usage_chart:
+    description: 磁盘空间使用分布
+    image_variable: disk_usage_image
+    title: 磁盘空间分配
+    type: pie
+  memory_usage_chart:
+    description: '{memory_chart_description}'
+    image_variable: memory_usage_image
+    title: 内存使用率分布
+    type: pie
+  network_traffic_chart:
+    description: 网络流量随时间变化趋势
+    image_variable: network_traffic_image
+    title: 网络流量趋势
+    type: line
+    x_label: 时间
+    y_label: 流量(MB/s)
+  performance_trend_chart:
+    description: 主要性能指标趋势
+    image_variable: performance_trend_image
+    title: 性能指标趋势
+    type: line
+    x_label: 时间
+    y_label: 使用率(%)
+  system_status_chart:
+    description: 各服务器运行状态占比
+    image_variable: system_status_image
+    title: 系统状态分布
+    type: pie
+report:
+  author: IT运维部
+  created_date: '2024-05-01'
+  title: 服务器性能分析报告
+  version: '1.0'
+sections:
+- charts:
+  - system_status_chart
+  content: '本报告对{period}的系统性能进行分析，共监控了{server_count}台服务器。报告生成日期：{report_date}。
+
+
+    系统整体运行状况良好，CPU平均使用率为{cpu_avg}，内存平均使用率为{memory_avg}。以下是详细分析。'
+  subsections: []
+  tables:
+  - server_info_table
+  title: 1. 系统概述
+- charts:
+  - cpu_trend_chart
+  content: 本章节对服务器CPU使用情况进行分析。系统平均CPU使用率为{cpu_avg}。
+  subsections: []
+  tables:
+  - cpu_stats_table
+  title: 2. CPU性能分析
+- charts:
+  - memory_usage_chart
+  content: 本章节对服务器内存使用情况进行分析。系统平均内存使用率为{memory_avg}。
+  subsections: []
+  tables:
+  - memory_stats_table
+  title: 3. 内存性能分析
+- charts:
+  - disk_usage_chart
+  content: 本章节对服务器存储空间使用情况进行分析。
+  subsections: []
+  tables:
+  - disk_stats_table
+  title: 4. 存储空间分析
+- charts:
+  - network_traffic_chart
+  content: 本章节对服务器网络性能进行分析。
+  subsections: []
+  tables:
+  - network_stats_table
+  title: 5. 网络性能分析
+- charts:
+  - performance_trend_chart
+  content: 本章节对服务器性能趋势进行分析。
+  subsections: []
+  tables:
+  - performance_table
+  title: 6. 性能趋势分析
+- content: 本章节提供系统运行中发现的问题和优化建议。
+  subsections: []
+  tables:
+  - issues_table
+  title: 7. 问题与建议
+tables:
+  cpu_stats_table:
+    columns:
+    - 服务器名称
+    - 平均使用率
+    - 峰值使用率
+    - 核心数
+    data_variable: cpu_stats_data
+    title: CPU使用情况
+  disk_stats_table:
+    columns:
+    - 服务器名称
+    - 总容量
+    - 已使用
+    - 使用率
+    data_variable: disk_stats_data
+    title: 磁盘使用情况
+  issues_table:
+    columns:
+    - 问题描述
+    - 严重程度
+    - 建议
+    data_variable: issues_data
+    title: 问题与建议
+  memory_stats_table:
+    columns:
+    - 服务器名称
+    - 总容量
+    - 已使用
+    - 使用率
+    data_variable: memory_stats_data
+    title: 内存使用情况
+  network_stats_table:
+    columns:
+    - 服务器名称
+    - 入站流量
+    - 出站流量
+    - 总流量
+    data_variable: network_stats_data
+    title: 网络流量情况
+  performance_table:
+    columns:
+    - 服务器名称
+    - CPU使用率
+    - 内存使用率
+    - 磁盘使用率
+    - 网络利用率
+    data_variable: performance_table_data
+    title: 性能指标汇总
+  server_info_table:
+    columns:
+    - 服务器名称
+    - IP地址
+    - CPU核心数
+    - 内存容量
+    data_variable: server_info_table_data
+    title: 服务器基本信息

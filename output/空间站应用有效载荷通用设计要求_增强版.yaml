@@ -1,0 +1,1491 @@
+report_order:
+- enable_polishing: true
+  text: ICS   49.020
+- enable_polishing: true
+  text: CCS  V  04
+- enable_polishing: true
+  text: 中 华 人 民 共 和 国 国 家 标 准
+- enable_polishing: true
+  text: GB/T   42044—2022
+- enable_polishing: true
+  text: 空间站应用有效载荷通用设计要求
+- enable_polishing: true
+  text: General design requirements for utilization payloads of space station
+- &id001
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: -10-12发布
+  type: title
+- section:
+  - *id001
+- &id002
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: -10-12实施
+  type: title
+- section:
+  - *id002
+  - enable_polishing: true
+    text: 国 家 市 场 监 督 管 理 总 局
+  - enable_polishing: true
+    text: 国 家 标 准 化 管 理 委 员 会
+  - enable_polishing: true
+    text: 发 布
+  - enable_polishing: true
+    text: GB/T  42044—2022
+  - enable_polishing: true
+    text: 目     次
+  - enable_polishing: true
+    text: GB/T    42044—2022
+  - enable_polishing: true
+    text: 前    言
+  - enable_polishing: true
+    text: 本文件按照GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定
+  - enable_polishing: true
+    text: 起草。
+  - enable_polishing: true
+    text: 请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。
+  - enable_polishing: true
+    text: 本文件由全国载人航天标准化技术委员会(SAC/TC 570)归口。
+  - enable_polishing: true
+    text: 本文件起草单位：中国科学院空间应用工程与技术中心、北京空间飞行器总体设计部、中国航天员
+  - enable_polishing: true
+    text: 科研训练中心、北京跟踪与通信技术研究所。
+  - enable_polishing: true
+    text: 本文件主要起草人：刘伟、赵黎平、钟红恩、张立宪、张伟、黄昆、刘颖、陶新、杨金禄、许文龙、符俊。
+  - enable_polishing: true
+    text: GB/T    42044—2022
+  - enable_polishing: true
+    text: 空间站应用有效载荷通用设计要求
+- &id003
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 范围
+  type: title
+- section:
+  - *id003
+  - enable_polishing: true
+    text: 本文件规定了空间站应用有效载荷的设计依据、设计原则、有效载荷分类、有效载荷通用设计及验
+  - enable_polishing: true
+    text: 证要求。
+  - enable_polishing: true
+    text: 本文件适用于空间站舱内外应用有效载荷的设计和验证。随货运飞船或载人飞船上行的有效载 荷，随载人飞船下行的有效载荷，以及在货运飞船、载人飞船及货物气闸舱开展在轨实(试)验的有效载
+  - enable_polishing: true
+    text: 荷可参照使用。
+- &id004
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 规范性引用文件
+  type: title
+- section:
+  - *id004
+  - enable_polishing: true
+    text: 下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文 件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本(包括所有的修改单)适用于
+  - enable_polishing: true
+    text: 本文件。
+  - enable_polishing: true
+    text: GB/T    30114.1   空间科学及其应用术语  第1部分：基础通用
+  - enable_polishing: true
+    text: GB/T    34829   空间站应用有效载荷数据通信规范
+  - enable_polishing: true
+    text: GB/T    35439   空间站应用有效载荷安全性、可靠性与维修性保证通用要求
+  - enable_polishing: true
+    text: GB  50868    建筑工程容许振动标准
+- &id005
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 术语和定义
+  type: title
+- section:
+  - *id005
+  - enable_polishing: true
+    text: GB/T 30114.1界定的术语和定义适用于本文件。
+- &id006
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 有效载荷分类
+  type: title
+- section:
+  - *id006
+  - enable_polishing: true
+    text: 有效载荷分类如下。
+  - enable_polishing: true
+    text: a)     舱内载荷主要包括实验柜标准载荷单元(SPU)、实验柜标准抽屉单元(SDU)、舱内独立载荷、 舱内标准单元载荷，其中：
+- &id007
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  SPU:采用背板固定安装在舱内科学实验柜或舱内空置机柜内，具有标准接口和包络，用 于实现特定科学实验目标的实验装置。SPU标准包络大小可为1倍、2倍或4倍单元；
+  type: title
+- section:
+  - *id007
+- &id008
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  SDU:采用标准导轨安装在舱内科学实验柜或舱内空置机柜内，具有标准接口和包络，用 于实现特定科学实验目标的实验装置。SDU标准包络大小可为1倍、2倍或3倍单元；
+  type: title
+- section:
+  - *id008
+- &id009
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  舱内独立载荷：安装在空间站密封舱内，具备独立完备功能和性能，除机、电、热、气等接口 支持外，不依赖于其他有效载荷完成任务的科学实验与技术试验载荷。在满足机、电、热、
+    气等接口约束条件下，舱内独立载荷可个性化设计；
+  type: title
+- section:
+  - *id009
+- &id010
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  舱内标准单元载荷：在舱内标准单元内开展实(试)验的有效载荷，其机械、供电、信息、热 及抽真空等接口由舱内标准单元提供。舱内标准单元载荷一般分为四种规格，分别为
+    I型、Ⅱ型、Ⅲ型、IV型。
+  type: title
+- section:
+  - *id010
+  - enable_polishing: true
+    text: b)    舱外载荷主要包括标准舱外载荷、非标准舱外载荷。其中，标准舱外载荷可分为中型标准舱外
+  - enable_polishing: true
+    text: GB/T    42044—2022
+  - enable_polishing: true
+    text: 载荷(包络尺寸不大于600 mm×600 mm×500 mm)、小型标准舱外载荷(包络尺寸不大于
+- &id011
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: mm×400    mm×500    mm)。
+  type: title
+- section:
+  - *id011
+- &id012
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 设计依据
+  type: title
+- section:
+  - *id012
+  - enable_polishing: true
+    text: 空间应用有效载荷的主要设计依据为研制任务书、研制技术要求、接口要求和设计规范。
+- &id013
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 设计原则
+  type: title
+- section:
+  - *id013
+  - enable_polishing: true
+    text: 空间应用有效载荷的设计原则如下。
+  - enable_polishing: true
+    text: a)     安全性、可靠性高：正常和故障情况下不危及航天员的安全和健康，不影响航天器安全及其飞 行任务，不影响其他系统正常工作；在保证功能和性能达到规定要求的条件下，尽量使用经过
+      飞行试验验证的、成熟的产品、部件、元器件及设计技术。
+  - enable_polishing: true
+    text: b)    应用效益最大化：符合应用任务需求，在满足安全要求的前提下，确保应用任务成功性，实现应 用效益最大化。
+  - enable_polishing: true
+    text: c)     适应空间环境和任务剖面要求：设计及试验条件保证载荷能够适应其工作环境(舱内外环境) 以及任务剖面要求。
+  - enable_polishing: true
+    text: d)     良好工效学设计：需航天员操作的载荷符合工效学要求并通过工效学评价。
+- &id014
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 机械设计要求
+  type: title
+- section:
+  - *id014
+- &id015
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1  结构设计
+  type: title
+- section:
+  - *id015
+- &id016
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.1  载荷的结构设计应符合强度和刚度的要求，同时采取热设计、电磁兼容性(EMC)设计和带电粒 子辐射的防护设计，为元器件创造适宜长时间工作的环境。
+  type: title
+- section:
+  - *id016
+- &id017
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.2  结构设计应经过充分的结构力学分析和试验验证，证明结构设计符合力学环境条件和接口 要求。
+  type: title
+- section:
+  - *id017
+- &id018
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.3 结构设计应具有良好的安全性、维修性，并符合空间站工程工效学专用技术文件的规定。
+  type: title
+- section:
+  - *id018
+- &id019
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.4 安装在科学实验柜或舱内空置机柜内的舱内载荷，结构设计外包络尺寸、安装方式等应适应柜 内基础支撑部分提供的机械支持接口，SPU、SDU采用背板固定或者导轨固定方式，非标准的舱内载荷
+    根据需要采用或同时采用背板、导轨和框架固定方式。安装在标准单元内的舱内载荷，结构设计外包络 尺寸、安装方式等应适应标准单元提供的机械支持接口。随舱发射的舱内载荷，其本体尺寸和质量的要
+    求见表1。
+  type: title
+- section:
+  - *id019
+  - enable_polishing: true
+    text: 表 1  随舱发射的舱内载荷规格、本体尺寸及质量
+  - enable_polishing: true
+    text: GB/T    42044—2022
+  - enable_polishing: true
+    text: 表 1  随舱发射的舱内载荷规格、本体尺寸及质量(续)
+- &id020
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.5  需要舱内转运的载荷尺寸应不大于舱间转移通道通径780 mm(局部切边)的尺寸约束。
+  type: title
+- section:
+  - *id020
+- &id021
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.6  中型标准舱外载荷、小型标准舱外载荷等通过载荷适配器安装，其机械接口设计应与载荷适配 器主动端的机械接口匹配。
+  type: title
+- section:
+  - *id021
+- &id022
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.7  通过舱外载荷挂点、舱外试验平台安装或固定安装的非标准舱外载荷，结构设计外包络尺寸、安 装方式等应符合空间站非标准舱外载荷机械接口要求。
+  type: title
+- section:
+  - *id022
+- &id023
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.8  需要通过机械臂实现舱外照料的舱外载荷，其机械接口设计应与舱外机械臂目标适配器和靶标 的机械接口匹配，进出舱方式、照料方式及包络尺寸应符合空间站机械臂接口要求以及空间站气闸舱进
+    出货物接口要求的规定。
+  type: title
+- section:
+  - *id023
+- &id024
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.9  随货运飞船、载人飞船上行的有效载荷结构设计应分别符合货运飞船、载人飞船的机械接口设 计要求。
+  type: title
+- section:
+  - *id024
+- &id025
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2  布局设计
+  type: title
+- section:
+  - *id025
+- &id026
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.1  应按科学实验柜或舱内空置机柜为舱内载荷提供的完整或分割的空间及任务规划安排合理 布局。
+  type: title
+- section:
+  - *id026
+- &id027
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.2 空间应用舱外载荷布局设计要求如下：
+  type: title
+- section:
+  - *id027
+  - enable_polishing: true
+    text: a)     应符合视场、朝向、安装及精测、就近布局等要求；
+  - enable_polishing: true
+    text: b)    电连接器插拔、设备总装等应符合对其操作通道和空间等的要求；
+  - enable_polishing: true
+    text: c)     应符合散热要求；
+  - enable_polishing: true
+    text: d)     在轨展开的舱外载荷，(其收拢状态)应确保符合发射包络尺寸要求，运动范围应符合在轨包络 尺寸要求；
+  - enable_polishing: true
+    text: e)     应确保航天员着舱外航天服操作的要求。
+- &id028
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3  连接设计
+  type: title
+- section:
+  - *id028
+- &id029
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.1  背部有接插件对接的舱内载荷应有导向设计。当有更换需求时，连接用紧固件应选用防脱落紧 固件，且应优先选用快拆紧固件。
+  type: title
+- section:
+  - *id029
+- &id030
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.2 通过舱外载荷适配器安装的标准舱外载荷连接方式、紧固件选用应符合空间站标准舱外载荷机 械接口要求。
+  type: title
+- section:
+  - *id030
+- &id031
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.3 舱外载荷与机械臂的连接方式、紧固件选用应符合空间站舱外载荷与机械臂机械接口要求。
+  type: title
+- section:
+  - *id031
+  - enable_polishing: true
+    text: GB/T    42044—2022
+- &id032
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.4  需航天员维修的紧固件的布局和设计应保证可视、可达，并留有足够的操作空间；每类紧固件均 应易于与其他类紧固件区分；拆装舱外载荷紧固件的操作力应与航天员着舱外航天服状态下的施力特
+    性匹配。
+  type: title
+- section:
+  - *id032
+- &id033
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.5  舱外载荷的连接点应保证与航天器结构之间具有足够的连接强度和刚度，同时连接接触面应符 合舱外载荷的热控(热传导)和电气接地要求，以及防冷焊设计要求。
+  type: title
+- section:
+  - *id033
+- &id034
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 4  抗力学环境设计
+  type: title
+- section:
+  - *id034
+- &id035
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 4.1  随舱发射的有效载荷抗力学环境设计要求如下：
+  type: title
+- section:
+  - *id035
+  - enable_polishing: true
+    text: a)     应具有足够的强度和刚度，能够经受力学试验、地面运输和操作、飞行入轨、在轨运行、在轨维 修中的力学载荷作用，并符合规定的安全裕度要求；
+  - enable_polishing: true
+    text: b)    载荷的结构部件应具有足够的屈服和强度安全裕度；
+  - enable_polishing: true
+    text: c)    大型载荷在安装状态下的固有频率不应与航天器和相关安装结构的固有频率产生耦合，并通 过试验验证对载荷性能不产生影响；
+  - enable_polishing: true
+    text: d)     在应力集中敏感处，应采取措施减小应力集中；在应力集中部位附近，可以开卸载槽、卸载孔或 卸载沟；
+  - enable_polishing: true
+    text: e)    对于交变温度场引起的循环热应力，设计中应合理选用线胀系数小、导热系数大的材料，以及 高温持久极限高、韧性好的材料，以提高抗热疲劳强度；结构应有热伸缩适应性，不同金属焊接
+      时尽可能选择膨胀系数相同或相似的材料。
+- &id036
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 4.2  随飞船发射的有效载荷抗力学环境设计要求如下：
+  type: title
+- section:
+  - *id036
+  - enable_polishing: true
+    text: a)    货物的结构设计应符合强度和刚度要求，同时兼顾热设计、EMC设计和带电粒子辐照的防护 设计；
+  - enable_polishing: true
+    text: b)    不符合飞船力学环境要求的有效载荷，应设计减振方案；
+  - enable_polishing: true
+    text: c)    采用支架安装或直接安装货物设计时， 一般宜保证其固有频率大于100 Hz,有特殊要求的货 物应另行协商确定。
+- &id037
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 4.3  运动部件的锁紧、解锁设计要求如下：
+  type: title
+- section:
+  - *id037
+  - enable_polishing: true
+    text: a)    锁紧应能经受上升阶段振动和冲击要求；
+  - enable_polishing: true
+    text: b)    限位与锁紧应能经受在轨振动和冲击要求；
+  - enable_polishing: true
+    text: c)     锁紧在经受上升阶段和/或在轨阶段后，应能正常解锁。
+- &id038
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 5  运动部件设计
+  type: title
+- section:
+  - *id038
+- &id039
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 5.1 运动部件应符合运动活动包络要求。
+  type: title
+- section:
+  - *id039
+- &id040
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 5.2  运动部件应采取防护设计，避免运动部件与机械臂、航天员活动相互之间造成影响。
+  type: title
+- section:
+  - *id040
+- &id041
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 5.3  运动部件应进行润滑设计和分析。
+  type: title
+- section:
+  - *id041
+- &id042
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 5.4 对于有相对运动的部件，如舱外伸展机构等，在最恶劣的运动条件下，总动力矩与总阻力矩的比 值(即动力比系数)应大于3。
+  type: title
+- section:
+  - *id042
+- &id043
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 供电设计要求
+  type: title
+- section:
+  - *id043
+- &id044
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1  一般要求
+  type: title
+- section:
+  - *id044
+- &id045
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.1  在实现功能和性能的前提下，载荷宜尽可能减少接口电路类型或选用的器件类型。
+  type: title
+- section:
+  - *id045
+- &id046
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.2  载荷的电路设计宜尽可能采用规范化设计，尽量采用推荐电路或在航天产品中已验证过的单元
+  type: title
+- section:
+  - *id046
+  - enable_polishing: true
+    text: GB/T    42044—2022
+  - enable_polishing: true
+    text: 电路和功能模块，确保电路设计规范和可靠
+- &id047
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.3  使用航天器一次母线电源和空间应用系统供电电源的载荷，应能承受由于故障或瞬态干扰在供 电电源偏离电压额定值的安全电压，并满足以下供电接口要求。
+  type: title
+- section:
+  - *id047
+  - enable_polishing: true
+    text: a)     单路用电功率应满足供电接口要求，瞬时功率(峰值功耗)不应超过供电接口允许的最大功率。
+  - enable_polishing: true
+    text: b)    应保证各路供电线路之间的可靠电气隔离；对每路供电线路采取可靠的过流保护措施，确保供 电线路和上一级供电设备的安全
+  - enable_polishing: true
+    text: c)     应用指令母线上只允许连接接触器、继电器线包和其他空间应用系统层测控专用设备负载，不 准许接其他负载。
+  - enable_polishing: true
+    text: d)     使用航天器指令电源的载荷，平台指令母线只能用于接触器及继电器线包供电。当航天器指 令母线用于继电器线包时，应在指令电源与继电器线包之间设置限流电阻。
+- &id048
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.4 使用航天器一次供电电源、空间应用系统供电电源和标准单元供电电源的载荷的各单机设备应 采取有效措施抑制启动电流浪涌(如采用限流电阻、软启动电路设计等),且启动浪涌不应影响设备前级
+    的熔断器或不应超过固态功率电子开关的保护曲线设定值。单机设备内多个电性能模块单元采用分布 式二次供电时，每个电性能模块单元应分别采取启动电流浪涌抑制措施。
+  type: title
+- section:
+  - *id048
+- &id049
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.5 载荷的供电线路应采取必要的短路防护措施，以避免造成航天器电源或空间应用系统电源 故障。
+  type: title
+- section:
+  - *id049
+- &id050
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.6 载荷接地要求如下。
+  type: title
+- section:
+  - *id050
+  - enable_polishing: true
+    text: a)     所有直接使用航天器一次电源的供电应有专用电源回线， 一次电源回流不应通过其他电源回 线、信号回线、结构地及其他结构件返回。
+  - enable_polishing: true
+    text: b)     直接使用一次电源的载荷内部电路应与其机壳及航天器结构隔离，隔离阻抗应不小于1MQ。
+  - enable_polishing: true
+    text: c)     对于将一次电源进行二次变换后再使用的载荷，应使一次电源回线与机壳隔离，与载荷二次电 源回线接地点相隔离，隔离阻抗应不小于1 MΩ。
+  - enable_polishing: true
+    text: d)     空间应用系统有效载荷配电器为载荷提供的28 V供电电源应有专用电源回线，该电源回流不 应通过其他电源回线、信号回线、结构地及其他结构件返回。
+  - enable_polishing: true
+    text: e)     直接使用空间应用系统电源的载荷内部电路应与其机壳及航天器结构隔离(浮地),隔离阻抗 应不小于1 MΩ。
+  - enable_polishing: true
+    text: f)     使用标准单元电源的载荷电源回流不应通过其他电源回线、信号回线、结构地及其他结构件返 回，机壳接地应通过标准单元提供的供电接口电连接器的“机壳地”接点实现，电阻值不大于
+- &id051
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: MQ,直接使用标准单元电源的载荷内部电路应与其机壳及航天器结构隔离(浮地),隔离阻 抗应不小于1 MΩ。
+  type: title
+- section:
+  - *id051
+  - enable_polishing: true
+    text: g)     载荷的浮地设备内部电路与机壳隔离，由电源回线作为其内部电路参考电位。隔离阻抗应不 小于10 MΩ,
+  - enable_polishing: true
+    text: h)     除有特殊要求需要绝缘安装外，所有载荷的结构外壳应通过搭接接地到航天器结构上。
+- &id052
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.7  电连接器要求如下。
+  type: title
+- section:
+  - *id052
+  - enable_polishing: true
+    text: a)     载荷电连接器应按功能独立使用，避免一个电连接器与多处相连。
+  - enable_polishing: true
+    text: b)     供电和功率驱动用连接器应与信息传输用连接器分开，控制火工装置用电连接器应单独使用 并标识清楚。
+  - enable_polishing: true
+    text: c)     具有多个电连接器的载荷，其电连接器的位置应合理安排设计，尽可能避免在插拔操作时出现 相互干涉。
+  - enable_polishing: true
+    text: d)    应进行环境适应性设计，舱外载荷电连接器应适应原子氧和紫外等舱外环境条件。
+  - enable_polishing: true
+    text: e)     通过载荷适配器安装的舱外载荷，应选用与载荷适配器匹配的专用电连接器。
+  - enable_polishing: true
+    text: GB/T    42044—2022
+- &id053
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2  舱内载荷供电设计
+  type: title
+- section:
+  - *id053
+- &id054
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.1  使用空间站平台供配电资源的舱内载荷，应按空间站平台的供配电设计要求执行。使用空间应 用系统供配电资源的舱内载荷，应按空间应用系统的供配电要求执行。使用标准单元供配电资源的舱
+    内载荷，应按标准单元的供配电要求执行。
+  type: title
+- section:
+  - *id054
+- &id055
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.2  舱内载荷可利用科学实验柜前面用户接口面板上电连接器提供的28 V电源或者矩形背插电连 接器提供的100 V电源供电接口，通过机柜控制器和面板开关进行加断电。
+  type: title
+- section:
+  - *id055
+- &id056
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.3  启动电流浪涌瞬态特性要求如下。
+  type: title
+- section:
+  - *id056
+  - enable_polishing: true
+    text: a)     使用28V电源启动时，启动电流应限制在其最大额定电流的1.5倍或2A(取其大者),持续时 间不大于5 ms,上升斜率不大于10⁶A/s。
+  - enable_polishing: true
+    text: b)    使用100V电源启动时，启动电流应限制在其最大额定电流的4倍且不超过20A,持续时间 不大于5 ms,上升斜率不大于10⁶A/s。
+- &id057
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3  舱外载荷供电设计
+  type: title
+- section:
+  - *id057
+- &id058
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.1  使用空间站平台供配电资源的舱外载荷，应按空间站平台的供配电设计要求执行。使用空间应 用系统供配电资源的舱外载荷，应按空间应用系统的供配电要求执行。
+  type: title
+- section:
+  - *id058
+- &id059
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.2  舱外标准载荷可利用载荷适配器电连接器提供的100V供电接口；通过舱外载荷挂点、舱外试 验平台安装的非标准舱外载荷可利用挂点对接装置被动端提供的100
+    V供电接口。
+  type: title
+- section:
+  - *id059
+- &id060
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.3 应采取有效措施(增加限流电阻或软启动电路等)抑制100 V供电负载的启动浪涌电流；浪涌幅 度应限制在其最大额定电流的4倍且不超过20A,持续时间不大于5ms,上升斜率不大于10⁶A/s。
+  type: title
+- section:
+  - *id060
+- &id061
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3.4  有机械臂转运和操作需求的舱外载荷，在舱外载荷转运过程中，舱外载荷与机械臂有供电接口 的，其接口设计应按空间站工程专用技术文件的规定执行。
+  type: title
+- section:
+  - *id061
+- &id062
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 热设计要求
+  type: title
+- section:
+  - *id062
+- &id063
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1 舱内载荷热设计
+  type: title
+- section:
+  - *id063
+- &id064
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.1 一般要求
+  type: title
+- section:
+  - *id064
+  - enable_polishing: true
+    text: 舱内载荷热设计一般要求如下。
+  - enable_polishing: true
+    text: a)     舱内载荷热接口包括实验柜支撑系统或标准单元提供的风冷接口和液冷接口，以及密封舱舱 内热环境。舱内载荷可根据需要选用液冷、风冷中的一种措施或组合措施，并可通过主动温控
+      设计保证特定的温度范围或温控精度。
+  - enable_polishing: true
+    text: b)    载荷主动温控功率应留有余量，适应低温工况和启动时的需求。
+  - enable_polishing: true
+    text: c)    优先选用结构简单、可靠性高、技术成熟、使用范围广的温控措施，以降低设计的复杂性。
+- &id065
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.2  风冷设计
+  type: title
+- section:
+  - *id065
+  - enable_polishing: true
+    text: 舱内载荷风冷设计要求如下。
+  - enable_polishing: true
+    text: a)    采用风冷设计的舱内载荷内部布局应能形成流畅的气流通道，不应阻塞进、出风口。
+  - enable_polishing: true
+    text: b)    舱内载荷内部有局部热风无法排出时，应增加导流风扇。
+  - enable_polishing: true
+    text: c)     实验柜支撑系统或标准单元提供的风量不符合舱内载荷散热需求时，舱内载荷内部可自带风 扇以强化风冷散热效果。
+  - enable_polishing: true
+    text: GB/T    42044—2022
+  - enable_polishing: true
+    text: d)    与实验柜支撑系统风道相通的舱内载荷，其风道应根据需要进行气隔离设计。
+- &id066
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.3  液冷设计
+  type: title
+- section:
+  - *id066
+  - enable_polishing: true
+    text: 舱内载荷液冷设计要求如下。
+  - enable_polishing: true
+    text: a)     应考虑管路接口规格、流量阻力特性、密闭工质的温度适应性、发射力学环境适应性、工质容 积、储存等相关因素，必要时考虑设置储能设备。
+  - enable_polishing: true
+    text: b)    对于采用液冷方式散热的舱内载荷，通过专用快换接头接入柜内散热液体回路，入口端采用 DN8X1G快换接口，出口端采用DN8X2G快换接口。
+  - enable_polishing: true
+    text: c)     与科学实验柜有液冷接口的舱内载荷，在柜体提供的分支基础上进行设计，不应增加分级，不 应增加流量在线调节装置，不应增加与液体工质接触的温度、压力、流量测量装置。
+  - enable_polishing: true
+    text: d)     载荷内部不应单独设置泵等二次增压设备及泄压装置。
+  - enable_polishing: true
+    text: e)     有更换需求的载荷应设计符合人机工效学操作要求的快速断接器。
+  - enable_polishing: true
+    text: f)     应根据舱内环境条件及自身热特性考虑防结露设计、防菌防霉设计。
+  - enable_polishing: true
+    text: g)     应保证与液体工质接触的管路、阀门、传感器等与液体工质(36%乙二醇水溶液)的材料相 容性。
+  - enable_polishing: true
+    text: h)    采用冷板液冷设计的舱内载荷冷板应由高热导率材料制成，载荷应设计内部传热途径，将热量 传输到冷板，与冷板安装接触面之间应添加导热填料或导热垫。
+- &id067
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2  舱外载荷热设计
+  type: title
+- section:
+  - *id067
+- &id068
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.1 一般要求
+  type: title
+- section:
+  - *id068
+  - enable_polishing: true
+    text: 舱外载荷热设计一般要求如下。
+  - enable_polishing: true
+    text: a)     舱外载荷热设计应满足其与空间站平台的热接口要求。
+  - enable_polishing: true
+    text: b)    应进行舱外载荷在轨外热流分析。
+  - enable_polishing: true
+    text: c)     小功耗载荷的热设计以被动热控措施为主，大功耗、中等功耗载荷的热设计以主动式热控 为主。
+  - enable_polishing: true
+    text: d)     温度敏感的舱外载荷和在阴影区可能出现温度过低的舱外载荷应进行主动控温，重要的加热 回路、控温线路和传感器应有备份；宜依靠电加热升温，依靠导热、辐射降温，不宜设置专门用
+      于降温的冷却设备，以降低设计复杂性。
+  - enable_polishing: true
+    text: e)     含样品的舱外载荷，应按样品的科学要求进行主动热设计，根据科学实验的需要，局部可采用 一定的制冷措施(如热电制冷等)。
+  - enable_polishing: true
+    text: f)     具有探测器类温度敏感元器件的舱外载荷，主动温控应能够为温度敏感元器件提供正常工作 温度范围。
+  - enable_polishing: true
+    text: g)     在转运过程中如需机械臂操作，与机械臂之间的热接口应符合空间站舱外载荷与机械臂的热 接口要求。
+- &id069
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.2  舱外载荷主动热设计
+  type: title
+- section:
+  - *id069
+  - enable_polishing: true
+    text: 舱外载荷主动热设计要求如下。
+  - enable_polishing: true
+    text: a)     大功耗载荷应预留快速断接器接口，内部设计冷板，通过外部液体回路进行散热和保温。
+  - enable_polishing: true
+    text: b)     中等功耗载荷应将热量集中传导至外部提供的热沉表面，最终通过外部液体回路进行散热。
+  - enable_polishing: true
+    text: c)     主动热控措施在高温端或低温端时，应保留一定余量的控制能力。
+  - enable_polishing: true
+    text: GB/T     42044—2022
+- &id070
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.3  舱外载荷被动热设计
+  type: title
+- section:
+  - *id070
+  - enable_polishing: true
+    text: 舱外载荷被动热设计要求如下。
+  - enable_polishing: true
+    text: a)     在舱外载荷的合适位置设置散热面，内部热源与辐射散热面应建立良好热通道，散热面喷涂热 控涂层；辐射散热面与热沉间尽量不应有遮挡。
+  - enable_polishing: true
+    text: b)     对散热面进行热控涂层处理时，应使散热面具有较大的表面发射率和较小的可见光表面吸 收率。
+  - enable_polishing: true
+    text: c)     选择热控涂层材料时应考虑涂层性能的退化问题，不应选用因污染会改变辐射性能的涂层。
+  - enable_polishing: true
+    text: d)     除了散热面之外的其他外露表面应使用多层热包覆隔热，减小外界热环境的影响。热包覆应 选用不影响载荷科学探测的材料。
+- &id071
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 信息与测控设计要求
+  type: title
+- section:
+  - *id071
+- &id072
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1  舱内载荷信息与测控设计
+  type: title
+- section:
+  - *id072
+  - enable_polishing: true
+    text: 舱内载荷信息与测控设计要求如下。
+  - enable_polishing: true
+    text: a)     舱内载荷可利用科学实验柜背插连接器和前面资源接口面板连接器提供的RS422和千兆以 太网信息通信资源；每个标准连接器信息接口包括一路RS422、
+      一路千兆以太网、 一路指令电 源、两路程控指令、 一路直采遥测和一路1-wire双总线温度采集接口。
+  - enable_polishing: true
+    text: b)     舱内载荷与科学实验柜的RS422为点对点连接，RS422通信链路波特率为115.2 kbit/s,用于 传输数据注入、时间码、数字量遥测、工程参数等数管数据。
+  - enable_polishing: true
+    text: c)     千兆以太网用于传输应用数据、数管数据，科学实验柜提供科学实验系统的单路千兆以太网最 大下行速率为600 Mbit/s,单柜多路千兆以太网下行速率不应超过650
+      Mbit/s。
+  - enable_polishing: true
+    text: d)     标准单元内载荷可利用标准单元后部提供的1553B总线和百兆以太网信息通信资源，1553B 总线用于传输数据注入、时间码、数字量遥测等数据，百兆以太网用于传输应用数据、工程参数
+      等数据。
+  - enable_polishing: true
+    text: e)     程控指令设计要求：
+- &id073
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  源类型为集电(漏)极开路门(OC门)开关；导通时集电极(命令线)电压不大于1.5V;负 脉冲宽度为80 ms±10 ms;
+  type: title
+- section:
+  - *id073
+- &id074
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  命令作用状态时，集电(漏)极开路门被接通(低电平),指令回路中有电流，吸收电流能力 不小于200 mA;命令非作用状态时，集电(漏)极开路门断开(高电平),指令回路中无
+    电流；
+  type: title
+- section:
+  - *id074
+- &id075
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  负载一端接程控命令线，另一端接负载供电电压，电压可选范围为3.3V～30V,负载最 大电流不大于180 mA;
+  type: title
+- section:
+  - *id075
+- &id076
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  负载电路能抑制遥控开关动作过程中产生的瞬态效应，正常运行时负载不应造成开/关命 令信号源的过载。
+  type: title
+- section:
+  - *id076
+  - enable_polishing: true
+    text: f)      舱内载荷内部不多于4个测点的温度采集，每路1-wire双总线温度采集接口可通过不多于 8个传感器实现对载荷内部的温度采集。
+- &id077
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2  舱外载荷信息与测控设计
+  type: title
+- section:
+  - *id077
+- &id078
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.1  测控设计
+  type: title
+- section:
+  - *id078
+  - enable_polishing: true
+    text: 舱外载荷的测控由平台、有效载荷舱外管理设备等共同完成，并符合以下要求。
+  - enable_polishing: true
+    text: GB/T   42044—2022
+  - enable_polishing: true
+    text: a)     测控分类分层支持条件：
+- &id079
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  第一层：舱外载荷的100V母线接通或断开、电压电流监测由平台完成；
+  type: title
+- section:
+  - *id079
+- &id080
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  第二层：有效载荷舱外管理设备的测控、母线切换由舱内配电器实现；
+  type: title
+- section:
+  - *id080
+- &id081
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  第三层：有效载荷舱外管理设备实现对舱外配电器应用电源1/2的加/断电及控制系统 A/B机切换；
+  type: title
+- section:
+  - *id081
+- &id082
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  第四层：有效载荷舱外管理设备实现对舱外载荷的测控。
+  type: title
+- section:
+  - *id082
+  - enable_polishing: true
+    text: b)    测控设计要求：
+- &id083
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  应能采集自身数字量遥测，通过其信息接口统一汇总至有效载荷舱外管理设备；
+  type: title
+- section:
+  - *id083
+- &id084
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  程控指令应实现有效载荷的加断电、切主备等；
+  type: title
+- section:
+  - *id084
+- &id085
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  平台提供的总线指令由有效载荷舱外管理设备、有效载荷舱外配电器接收并解析，实现对 有效载荷的程控。
+  type: title
+- section:
+  - *id085
+- &id086
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.2 数据管理
+  type: title
+- section:
+  - *id086
+  - enable_polishing: true
+    text: 舱外载荷的数据管理由应用信息主机、有效载荷舱外管理设备、有效载荷自身共同完成，并符合以
+  - enable_polishing: true
+    text: 下要求。
+  - enable_polishing: true
+    text: a)    数据管理分层、分类设计：
+- &id087
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  第一层：平台通过与应用信息主机之间的1553B接口实现数据管理；
+  type: title
+- section:
+  - *id087
+- &id088
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  第二层：应用信息主机通过1553、1553B接口实现对非标准舱外载荷、有效载荷舱外管理 设备的数据管理；
+  type: title
+- section:
+  - *id088
+- &id089
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  第三层：有效载荷舱外管理设备实现对舱外载荷的数据管理；
+  type: title
+- section:
+  - *id089
+- &id090
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  第四层：舱外载荷实现自身的数据管理。
+  type: title
+- section:
+  - *id090
+  - enable_polishing: true
+    text: b)    有效载荷数据管理设计应按GB/T 34829的规定执行。
+- &id091
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.3  数据传输
+  type: title
+- section:
+  - *id091
+  - enable_polishing: true
+    text: 舱外载荷的数据传输接口要求应符合应用信息系统对舱外载荷的数传接口要求，并符合以下要求：
+  - enable_polishing: true
+    text: a)    下行应用数据和工程数据由应用信息系统统一接收管理，经平台下行；
+  - enable_polishing: true
+    text: b)    舱内外设备间通过舱内外的应用信息网相互连接的通路进行传输；
+  - enable_polishing: true
+    text: c)    信息传输应通过舱内应用信息系统和舱外应用信息系统转接完成；
+  - enable_polishing: true
+    text: d)    数据通过标准接口使用应用信息网络中布置的在轨数据存储资源和数据处理资源。
+- &id092
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2.4  其他要求
+  type: title
+- section:
+  - *id092
+  - enable_polishing: true
+    text: 其他要求如下。
+  - enable_polishing: true
+    text: a)     标准舱外载荷通过与舱外载荷适配器主动端巡检遥测接口采集舱外载荷适配器主动端模拟量 遥测，将模拟量遥测转换为数字量遥测，标准舱外载荷与舱外载荷适配器主动端的巡检接口设
+      计按空间站工程专用技术文件的规定执行。
+  - enable_polishing: true
+    text: b)    有机械臂转运和操作需求的舱外载荷，在舱外载荷转运过程中，舱外载荷与机械臂有信息接口 的，其接口设计按空间站工程专用技术文件的规定执行。
+- &id093
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 气体接口设计要求
+  type: title
+- section:
+  - *id093
+- &id094
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1 一般要求
+  type: title
+- section:
+  - *id094
+  - enable_polishing: true
+    text: 空间站实验舱内部分科学实验柜为舱内载荷提供真空接口、废气排放接口和氮气接口等气体接口。
+  - enable_polishing: true
+    text: GB/T   42044—2022
+- &id095
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2 真空接口/废气排放接口设计
+  type: title
+- section:
+  - *id095
+  - enable_polishing: true
+    text: 舱内载荷使用抽真空接口、废气排放接口的要求如下。
+  - enable_polishing: true
+    text: a)    可通过科学实验柜提供的软管实现真空连接和废气连接，其中，软管与真空连接端应采用 DN16FW1M(弯头型)或DN16FZlM(直通型)快换接头；软管与废气连接端应采用
+      DN16FW2M(弯头型)或DN16FZ2M(直通型)快换接头。
+  - enable_polishing: true
+    text: b)    真空接口、废气排放接口的真空指标为：真空系统总阀处、排废气系统总阀处真空度不大于 0.15 Pa;2 h内，能将100L的载荷工作区从1个标准大气压降到机柜接口处真空度。
+  - enable_polishing: true
+    text: c)     舱内载荷经真空接口、废气排放接口排放气体的初始温度为16℃~45 ℃、压力不大于
+- &id096
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: kPa(绝对压力)。
+  type: title
+- section:
+  - *id096
+  - enable_polishing: true
+    text: d)    设置过滤装置，排放输出至真空接口、废气排放接口的气体颗粒不大于50 μm。
+  - enable_polishing: true
+    text: e)    使用废气排放接口单次排气量不大于2000L(1 atm)。
+  - enable_polishing: true
+    text: f)     应通过设计降低排放气体中的水蒸气成分，以防止结露。
+  - enable_polishing: true
+    text: g)    应通过设计去除或收集不允许排放的成分，经处理后的排出气体成分应与真空管路、排废气管 路材料相容。
+- &id097
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 3  氮气接口设计
+  type: title
+- section:
+  - *id097
+  - enable_polishing: true
+    text: 氮气接口设计要求如下。
+  - enable_polishing: true
+    text: a)    科学实验柜内应设置控制氮气流量、通断的阀门。
+  - enable_polishing: true
+    text: b)    手动调控装置应设计为从科学实验柜前面进行操作。
+  - enable_polishing: true
+    text: c)    氮气接口应按氮气供应时最大设计压力进行设计。
+  - enable_polishing: true
+    text: d)    确保氮气接口获得的氮气不与舱内空气进行交换。
+- &id098
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 工效学设计要求
+  type: title
+- section:
+  - *id098
+  - enable_polishing: true
+    text: 舱内外载荷的工效学设计应按空间站工程工效学专用技术文件的规定执行，通过相关评价，并符合
+  - enable_polishing: true
+    text: 以下要求。
+  - enable_polishing: true
+    text: a)     航天员可能触及的有效载荷表面，应无毛刺、尖角、锐变等突出物，其外露边和外露角的尺寸应 符合专用技术文件的规定，不符合规定时，应采取遮挡措施。
+  - enable_polishing: true
+    text: b)    需要航天员操作的载荷，不应对舱外航天服和航天员产生可能造成伤害的反冲；对航天员操作 后需明确操作状态的载荷，应为航天员提供有效的反馈，如机械反馈、视觉反馈或组合反馈。
+  - enable_polishing: true
+    text: c)     航天员与操作载荷之间应有充足的信息联系，并保证信息的可视、可读、可懂。
+  - enable_polishing: true
+    text: d)    应采用统一规定、简洁、易懂的标识和编码，其设置应在航天员或舱外服视野约束条件下可视， 在照明灯和阳照面条件下均易识别。
+  - enable_polishing: true
+    text: e)     线缆应有明确的标识，长度较大的线缆应设计固定措施，易损坏的线缆应设计防护措施；规划 线缆的路径，使其不应被卡住、不应妨碍航天员的作业活动、不应构成安全隐患(如松垂、挂
+      钩)等。
+  - enable_polishing: true
+    text: f)     需航天员操作的气体和液体管道应具有弯曲能力，管道的布局和路径不应影响航天员活动。 管道连接应便于航天员操作，并设计防插错标识。
+  - enable_polishing: true
+    text: g)    连接器优先选用符合单手操作的连接器，应便于组件和单元的拆卸和更换，连接或卸开一个连 接器不应要求拆卸其他连接器，在连接和拆卸过程中不应使人员和设备受到危险泄露、电击、
+  - enable_polishing: true
+    text: GB/T    42044—2022
+  - enable_polishing: true
+    text: 机械能释放的影响。
+  - enable_polishing: true
+    text: h)     连接器应符合航天员操作力和人体测量学的要求，应设计连接器连接的对准措施和连接到位 提示，应符合防差错的要求。
+  - enable_polishing: true
+    text: i)      需航天员操作、观察的舱外载荷，应根据人-舱外航天服系统舱外作业能力基线和出舱活动相 关工效学要求开展工效学设计。
+  - enable_polishing: true
+    text: j)     需航天员在机械臂辅助下转运的舱外载荷，应便于航天员抓握和使用系绳等方式携带。应考 虑转运空间和转移路径的约束，其形状、尺寸、质量等属性应符合工效学要求。
+- &id099
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 医学设计要求
+  type: title
+- section:
+  - *id099
+  - enable_polishing: true
+    text: 舱内外载荷的医学设计应按空间站工程医学专用技术文件以及空间站有效载荷医学要求与评价文
+  - enable_polishing: true
+    text: 件的规定执行，并符合以下要求。
+  - enable_polishing: true
+    text: a)     非金属材料应优先选择具有一定防火和阻燃性能及抗菌防霉性能的材料，并按载人航天器非 金属材料选用要求进行选择。
+  - enable_polishing: true
+    text: b)     对于含有泵、离心机、电机、风机等较强振动源的载荷的机械振动要求，应符合GB 50868中通 用机械振动限制要求，满足空间站工程医学要求中的手传振动要求。
+  - enable_polishing: true
+    text: c)     载荷应制定有效的地面及在轨微生物控制措施，并配置必要的处理用品。
+  - enable_polishing: true
+    text: d)     必须使用放射性核素时，应按飞船乘员舱电离辐射防护文件的规定进行管理。
+  - enable_polishing: true
+    text: e)     射频辐射泄漏限值按空间站射频辐射医学要求中平均功率密度的1/5进行控制。
+  - enable_polishing: true
+    text: f)     不同接触时间内载荷泄露有效辐照度限值见表2。
+  - enable_polishing: true
+    text: 表 2  不同接触时间内载荷泄露有效辐照度限值(Eeff)
+  - enable_polishing: true
+    text: g)     舱内载荷的噪声控制应符合空间站舱内噪声医学要求，不对航天员造成伤害。
+  - enable_polishing: true
+    text: h)     舱内载荷优先使用1类、1M类激光器；使用2类、2M类、3R类激光器时，应采取针对性的安 全性设计；3B类和4类激光器应限定在载荷封闭空间内使用，确保对外无激光(包括散射光、
+      漫反射光等)泄漏；特殊需求导致不得不选用3B以上级别激光器的情况下，应采取严格的工 程控制措施和管理程序措施。
+  - enable_polishing: true
+    text: i)      舱外载荷使用激光器时，应采取针对性的安全性设计，在影响航天员出舱时应允许关闭激 光器。
+  - enable_polishing: true
+    text: GB/T   42044—2022
+- &id100
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 安全性设计要求
+  type: title
+- section:
+  - *id100
+  - enable_polishing: true
+    text: 舱内外载荷应按空间站工程安全性专用技术文件的规定开展安全性分析，进行安全性设计，并符合
+  - enable_polishing: true
+    text: 以下要求。
+  - enable_polishing: true
+    text: a)    需要航天员操作的舱内外载荷应进行安全防护设计，保证航天员安全。
+  - enable_polishing: true
+    text: b)    舱内外载荷应进行供电安全性设计(包括接地、绝缘、母线隔离等),确保载荷和平台供电安全。
+  - enable_polishing: true
+    text: c)     显示参数及报警装置应具备防误判和误报功能，为航天员提供必要的参数显示，并规定预警和 报警门限值。
+  - enable_polishing: true
+    text: d)    关键载荷应具有故障诊断、隔离和恢复能力。
+  - enable_polishing: true
+    text: e)    应对可能引起灾难或严重后果的操作进行防误操作设计并采取有效的防误操作措施。
+  - enable_polishing: true
+    text: f)     有密闭气体的舱内外载荷，应进行失压与过压安全性设计。
+  - enable_polishing: true
+    text: g)     航天员可触的载荷外表面及内部空间的接触点温度一般控制在10℃~45 ℃之间。当超出温 度要求时，应有警示性标识和防护措施。
+  - enable_polishing: true
+    text: h)    舱内外载荷功能应具备应急安全模式，危及航天员安全时，支持采取应急恢复措施；在采取应 急措施的过程中，应避免载荷出现造成航天员伤害的各种因素。
+  - enable_polishing: true
+    text: i)     为防止静电放电造成设备损害、航天员受伤，舱内外载荷应采取严格控制措施减少差分充电， 外表面材料应尽量采用导电材料，所有表面均良好接地，避免空腔和大绝缘面积；装在舱外的
+      大型实验设施所用电缆应屏蔽。
+  - enable_polishing: true
+    text: j)     生物安全性设计按载人航天工程有效载荷生物安全通用要求的规定执行。
+  - enable_polishing: true
+    text: k)    载荷操作过程中，尽可能避免气体、液体、残渣等逸出，载荷应提供航天员操作防护用品，以及 及时回收的措施。
+- &id101
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 可靠性设计要求
+  type: title
+- section:
+  - *id101
+  - enable_polishing: true
+    text: 舱内外载荷可靠性设计应按空间站工程可靠性专用技术文件的规定执行，并符合以下要求。
+  - enable_polishing: true
+    text: a)    根据任务特点、子系统、部组件对于载荷运行的关键程度、维修难度和可靠性定量要求，合理开 展冗余设计。
+  - enable_polishing: true
+    text: b)    结合舱内外条件及空间环境条件，开展强度裕度、性能裕度、寿命裕度、防热裕度等设计和试验 验证。
+  - enable_polishing: true
+    text: c)     关键载荷应通过容差分析进行参数设计，确保载荷的性能稳定性；关键电路和接口电路应进行 潜在通路分析，避免潜在通路的存在。
+  - enable_polishing: true
+    text: d)    载荷的环境适应性设计应考虑冲击、振动、噪声等力学环境，以及贮存和在轨使用环境对元器 件、原材料的影响，并为其提供必要的防护；舱外载荷还应考虑辐射、原子氧、微流星等空间环
+      境的影响，并为其提供必要的防护。
+  - enable_polishing: true
+    text: e)     根据元器件的工作应力，主要是电应力和热应力，选取合适的降额因子进行降额设计，降额设 计按元器件降额准则文件的规定执行；舱外载荷元器件降额设计，应考虑辐射造成的参数漂移
+      及性能变化，以及抗辐射要求的附加降额。降额等级包括I、Ⅱ、Ⅲ三个等级，根据载荷等级来 确定相应的降额等级。载荷等级划分按GB/T 35439的规定执行。四类不同等级载荷的元器
+      件降额等级应符合以下要求：
+- &id102
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  I类、Ⅱ类载荷的元器件采用I级降额；
+  type: title
+- section:
+  - *id102
+  - enable_polishing: true
+    text: GB/T    42044—2022
+- &id103
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  Ⅲ类载荷的关键元器件采用I级降额，其他Ⅲ类载荷的元器件采用Ⅱ级降额；
+  type: title
+- section:
+  - *id103
+- &id104
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  IV类载荷的元器件采用Ⅲ级降额。
+  type: title
+- section:
+  - *id104
+- &id105
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 维修性设计要求
+  type: title
+- section:
+  - *id105
+  - enable_polishing: true
+    text: 载荷维修性设计应按空间站工程维修性专用技术文件的规定执行，并符合以下要求。
+  - enable_polishing: true
+    text: a)     综合考虑故障影响、载荷设计特点、寿命周期和使用等因素，遵循以可靠性为基础的维修性设 计，舱内外载荷可选用不同的维修策略，包括修复性维修、定期开展的预防性维修、视情开展的
+      预防性维修、基于状态监测的预防性维修。
+  - enable_polishing: true
+    text: b)    舱内外载荷应进行模块化、互换性、可达性设计，并符合维修性设计手册文件规定的相关设计 要求。
+- &id106
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  模块的尺寸、重量应符合空间站的上下行及装卸的能力要求。
+  type: title
+- section:
+  - *id106
+- &id107
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  预期需在轨更换的模块应设计成模块化。
+  type: title
+- section:
+  - *id107
+- &id108
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  设计上要求相同的模块单元、具有相同编号或标识的单元、功能相同应用位置不同的单元 (尤其是失效率高的单元)等情形应采用物理和功能完全互换性设计。
+  type: title
+- section:
+  - *id108
+- &id109
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  应提供航天员良好的视觉可达和实体可达，以及足够的操作空间。
+  type: title
+- section:
+  - *id109
+  - enable_polishing: true
+    text: c)     备件供应方案应考虑包括全寿命周期备件的需求、准备、运输、上行、在轨存储等事宜。
+  - enable_polishing: true
+    text: d)     宜采用空间站的通用工具和保障设备，专用工具和保障设备应与设备同步研制。
+- &id110
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 测试性设计要求
+  type: title
+- section:
+  - *id110
+  - enable_polishing: true
+    text: 载荷测试性设计要求如下。
+  - enable_polishing: true
+    text: a)     设计并优化测试点的布局，提高与测试设备的兼容性，便于载荷性能测试。
+  - enable_polishing: true
+    text: b)    合理设计机内测试(Built-in Test,BIT)功能，符合故障检测与隔离、状态监测的要求。
+  - enable_polishing: true
+    text: c)     标准板卡应包含BIT功能，便于故障诊断和功能测试。
+  - enable_polishing: true
+    text: d)     安全关键电路、控制器及防护装置的设计应便于安全防护功能的测试与验证。
+- &id111
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 电磁兼容性设计要求
+  type: title
+- section:
+  - *id111
+  - enable_polishing: true
+    text: 载荷电磁兼容性设计要求如下。
+  - enable_polishing: true
+    text: a)     电磁兼容设计应符合空间站总体技术要求及空间站专用技术文件的规定，并应与机、电、热等 设计同步进行。
+  - enable_polishing: true
+    text: b)    辐射发射控制应按规定的辐射发射测试项目、下凹控制频段和限制执行。
+  - enable_polishing: true
+    text: c)     敏感度应按规定的敏感度测试项目、特殊控制的频段及限制执行。
+  - enable_polishing: true
+    text: d)     载荷研制、生产、贮存、使用、运输等过程中应采取静电防护措施，对静电敏感的载荷应有静电 泄放渠道；关键电子产品应符合航天系统电磁兼容性文件中静电敏感度的规定。
+  - enable_polishing: true
+    text: e)     载荷结构上所有导电部件均应采取电搭接设计，任两个金属件间的直流阻抗应不大于10mΩ, 碳纤维件的直流搭接阻抗应不大于50 Ω。
+  - enable_polishing: true
+    text: f)     所有直接使用航天器一次电源的供电应有专用的电源回线， 一次电源回线不应通过其他电源  回线、信号回线、结构地及其他结构件返回；直接使用一次电源的载荷内部电路应与其机壳及  航天器结构隔离，隔离阻抗应不小于1
+      MΩ;对于将一次电源进行二次变换后再使用的载荷，
+  - enable_polishing: true
+    text: GB/T   42044—2022
+  - enable_polishing: true
+    text: 一次电源回线应与机壳隔离。
+- &id112
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 设计验证要求
+  type: title
+- section:
+  - *id112
+- &id113
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1 有效载荷设计验证
+  type: title
+- section:
+  - *id113
+- &id114
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.1 有效载荷应进行设计验证，要求如下。
+  type: title
+- section:
+  - *id114
+  - enable_polishing: true
+    text: a)     单机级结构设计验证要求：
+- &id115
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  整机结构设计应以鉴定试验型谱和量级的包络并加以适当的裕度作为各项试验验证的条 件，且不应低于设计采用的载荷；对关键部组件应在试验中测量其响应值，以确认其符合
+    环境条件要求；
+  type: title
+- section:
+  - *id115
+- &id116
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  可对整机、关键部组件进行摸底试验；通过试验状态及试验数据对试件结构性能进行评 价；必要时，实施设计改进，生产新试件，再次进行试验验证。
+  type: title
+- section:
+  - *id116
+  - enable_polishing: true
+    text: b)    供电设计验证要求：应对供电设计相关功能、性能、指标进行验证。
+  - enable_polishing: true
+    text: c)     热设计验证要求：
+- &id117
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  热试验包括例行试验和专项试验，例行试验主要包括热循环试验、热真空试验、老炼试验， 专项试验包括热平衡试验、热光学试验、热变形试验等；
+  type: title
+- section:
+  - *id117
+- &id118
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  对需进行热平衡试验的载荷，应在不同工作模式和不同工况下验证热设计。对于没有条 件进行热平衡试验的载荷，应进行热分析复核复算。
+  type: title
+- section:
+  - *id118
+  - enable_polishing: true
+    text: d)     信息与测控设计通过与应用信息系统的接口对接，验证通信协议的符合性、性能指标等。
+  - enable_polishing: true
+    text: e)     针对有真空接口、废气排放接口和氮气接口等气体接口的舱内载荷验证其使用方式、接口匹配 性等。
+  - enable_polishing: true
+    text: f)    工效学设计主要通过定量验证和定性验证的方法，对工效学设计指标进行验证，并通过评价。
+  - enable_polishing: true
+    text: g)     医学设计依据医学评价大纲规定的医学评价项目实施医学评价。
+  - enable_polishing: true
+    text: h)     安全性验证与评估采用定性和定量相结合的方法，包括试验、仿真、分析、设计评审及检验等。 所选择的验证方法应考虑其充分性和有效性：
+- &id119
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  应对确定的安全性关键项目进行专门的安全性评审；
+  type: title
+- section:
+  - *id119
+- &id120
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  严重性等级为I、Ⅱ级的危险，其安全性验证应进行第三方复核、复算或评定；
+  type: title
+- section:
+  - *id120
+- &id121
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  对于采用安全装置、报警装置及特殊规程控制危险的项目，其有效性应通过专门的安全性 试验验证。
+  type: title
+- section:
+  - *id121
+  - enable_polishing: true
+    text: i)     可靠性试验与评价主要通过环境应力筛选、可靠性增长试验、可靠性鉴定试验及可靠性评估等 进行验证。
+  - enable_polishing: true
+    text: j)     维修性设计验证包括定性定量验证及维修性分析评价：
+- &id122
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  维修性验证应根据维修性试验与评定文件或采用其他方法制定试验方案，并进行维修性 验证试验，全面考核载荷是否符合规定的维修性定性定量要求；
+  type: title
+- section:
+  - *id122
+- &id123
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  对难以组织维修性验证试验的载荷，可采用维修性仿真、分析、相似产品和低层次产品的 维修性信息，评价载荷维修性对于规定维修性指标的符合程度。
+  type: title
+- section:
+  - *id123
+  - enable_polishing: true
+    text: k)     测试性设计评价的主要内容包括：
+- &id124
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  发现异常或差错的能力；
+  type: title
+- section:
+  - *id124
+- &id125
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  检测与隔离故障的能力；
+  type: title
+- section:
+  - *id125
+- &id126
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  故障隔离指示与测试结果之间的符合程度。
+  type: title
+- section:
+  - *id126
+- &id127
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  电磁兼容性设计要求通过EMC测试进行验证。
+  type: title
+- section:
+  - *id127
+  - enable_polishing: true
+    text: GB/T   42044—2022
+- &id128
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 1.2 有效载荷的设计验证可根据具体的研制阶段、载荷重要等级及其技术成熟度等实际情况，由载
+  type: title
+- section:
+  - *id128
+  - enable_polishing: true
+    text: 荷研制方提出申请后，对19.1.1规定的设计验证要求进行适当裁剪。
+- &id129
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 2  系统级及系统间试验验证
+  type: title
+- section:
+  - *id129
+  - enable_polishing: true
+    text: 有效载荷应进行系统级及系统间试验验证，要求如下。
+  - enable_polishing: true
+    text: a)     按随舱上行或者随船上行的情况，参加整舱或整船的力学试验验证。
+  - enable_polishing: true
+    text: b)    通过电接口测试、桌面联试、空间站测试等验证电设计：
+- &id130
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  载荷研制单位应参加系统总体组织的系统级桌面联试，验证与在轨支持设备之间的供电、 测控、信息接口等的匹配性和通信协议的正确性。
+  type: title
+- section:
+  - *id130
+- &id131
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  载荷按要求参加必要的整器测试，验证载荷整器接口匹配性、兼容性等。
+  type: title
+- section:
+  - *id131
+- &id132
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: )  载荷按要求参加系统间EMC测试。
+  type: title
+- section:
+  - *id132
+  - enable_polishing: true
+    text: c)     载荷按要求参加整器热试验，验证载荷热环境适应性。
+  - enable_polishing: true
+    text: d)    载荷通过空间站平台的接口对接及电测验证电接口及通信协议的符合性等。
+  - enable_polishing: true
+    text: e)     在集成测试、系统级试验验证等过程验证光学敏感探测器阳光直射保护功能。
+  - table:
+    - columns:
+      - 舱内载荷规格
+      - 舱内载荷规格
+      - '本体尺寸
+
+        (宽×深×高)
+
+        mm'
+      - '质量
+
+        kg'
+      condition: ''
+      description: 数据表格 - 表1
+      table_name: table_1
+      type: direct_query
+  - table:
+    - columns:
+      - 舱内载荷规格
+      - 舱内载荷规格
+      - '本体尺寸
+
+        (宽×深×高)
+
+        mm'
+      - '质量
+
+        kg'
+      condition: ''
+      description: 数据表格 - 表2
+      table_name: table_2
+      type: direct_query
+  - table:
+    - columns:
+      - 接触时间
+      - '辐照度限值
+
+        μW/cm²'
+      - 接触时间
+      - '辐照度限值
+
+        μW/cm²'
+      condition: ''
+      description: 数据表格 - 表3
+      table_name: table_3
+      type: direct_query

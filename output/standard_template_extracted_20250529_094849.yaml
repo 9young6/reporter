@@ -1,0 +1,530 @@
+!!python/object/apply:collections.OrderedDict
+- - - metadata
+    - !!python/object/apply:collections.OrderedDict
+      - - - title
+          - 标准文档模板
+        - - author
+          - DOCX转换测试系统
+        - - created
+          - '2013-12-23T23:15:00'
+        - - modified
+          - '2013-12-23T23:15:00'
+        - - revision
+          - 1
+  - - sections
+    - - !!python/object/apply:collections.OrderedDict
+        - - - title
+            - 目录
+          - - level
+            - 1
+          - - clean_title
+            - 目录
+          - - content
+            - - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - (这里将显示自动生成的目录)
+      - !!python/object/apply:collections.OrderedDict
+        - - - title
+            - 1 文本格式示例
+          - - level
+            - 1
+          - - clean_title
+            - 文本格式示例
+          - - number
+            - '1'
+          - - content
+            - - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 这是一个普通段落，展示默认的文本格式。文档使用Times New Roman字体，12pt字号，并使用标准行距。
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 下面展示不同的文本格式：
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 这段文字包含 粗体文本、斜体文本 和 带下划线的文本。
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - '这段文字包含不同颜色: 红色、绿色 和 蓝色。'
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - '这段文字包含不同大小: 小号文本、标准文本 和 大号文本。'
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 下面是一个引用样式的文本段落：
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 这是一段引用文本，使用斜体和缩进来区分普通文本。引用通常用于表示从其他来源引用的内容或者特别需要强调的部分。
+                  - - style
+                    - Quote
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 下面是一个代码样式的文本段落：
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - "def hello_world():\n    print(\"Hello, World!\")\n    return\
+                      \ True"
+                  - - style
+                    - Code
+          - - subsections
+            - - !!python/object/apply:collections.OrderedDict
+                - - - title
+                    - 1.1 多段落文本
+                  - - level
+                    - 2
+                  - - clean_title
+                    - 多段落文本
+                  - - number
+                    - '1.1'
+                  - - content
+                    - - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 这是第一段。这段文字主要用来测试多段落的情况。段落是文档的基本结构单位，每个段落可以有自己的样式和格式。
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 这是第二段。在文档中添加多个段落可以使内容结构更清晰，便于阅读和理解。
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 这是第三段。通过适当的段落划分，可以让文档内容更有条理性，同时也符合写作规范。
+      - !!python/object/apply:collections.OrderedDict
+        - - - title
+            - 2 列表示例
+          - - level
+            - 1
+          - - clean_title
+            - 列表示例
+          - - number
+            - '2'
+          - - subsections
+            - - !!python/object/apply:collections.OrderedDict
+                - - - title
+                    - 2.1 无序列表
+                  - - level
+                    - 2
+                  - - clean_title
+                    - 无序列表
+                  - - number
+                    - '2.1'
+                  - - content
+                    - - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 以下是无序列表示例：
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - • 苹果
+                          - - style
+                            - List Bullet
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - • 香蕉
+                          - - style
+                            - List Bullet
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - • 橙子
+                          - - style
+                            - List Bullet
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - • 葡萄
+                          - - style
+                            - List Bullet
+              - !!python/object/apply:collections.OrderedDict
+                - - - title
+                    - 2.2 有序列表
+                  - - level
+                    - 2
+                  - - clean_title
+                    - 有序列表
+                  - - number
+                    - '2.2'
+                  - - content
+                    - - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 以下是有序列表示例：
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 1. 第一步：准备材料
+                          - - style
+                            - List Number
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 2. 第二步：混合材料
+                          - - style
+                            - List Number
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 3. 第三步：烹饪
+                          - - style
+                            - List Number
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 4. 第四步：装盘上菜
+                          - - style
+                            - List Number
+              - !!python/object/apply:collections.OrderedDict
+                - - - title
+                    - 2.3 多级列表
+                  - - level
+                    - 2
+                  - - clean_title
+                    - 多级列表
+                  - - number
+                    - '2.3'
+                  - - content
+                    - - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 以下是多级列表示例：
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 1. 第一章
+                          - - style
+                            - List Number
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - list_item
+                          - - text
+                            - a) 第一节
+                          - - style
+                            - List Bullet 2
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - i. 小节一
+                          - - style
+                            - List Bullet 3
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - ii. 小节二
+                          - - style
+                            - List Bullet 3
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - list_item
+                          - - text
+                            - b) 第二节
+                          - - style
+                            - List Bullet 2
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 2. 第二章
+                          - - style
+                            - List Number
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - list_item
+                          - - text
+                            - a) 第一节
+                          - - style
+                            - List Bullet 2
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - list_item
+                          - - text
+                            - b) 第二节
+                          - - style
+                            - List Bullet 2
+      - !!python/object/apply:collections.OrderedDict
+        - - - title
+            - 3 表格示例
+          - - level
+            - 1
+          - - clean_title
+            - 表格示例
+          - - number
+            - '3'
+          - - subsections
+            - - !!python/object/apply:collections.OrderedDict
+                - - - title
+                    - 3.1 简单表格
+                  - - level
+                    - 2
+                  - - clean_title
+                    - 简单表格
+                  - - number
+                    - '3.1'
+                  - - content
+                    - - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 以下是一个简单的表格示例：
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 表3-1 人员信息表
+              - !!python/object/apply:collections.OrderedDict
+                - - - title
+                    - 3.2 复杂表格
+                  - - level
+                    - 2
+                  - - clean_title
+                    - 复杂表格
+                  - - number
+                    - '3.2'
+                  - - content
+                    - - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 以下是一个更复杂的表格示例，包含合并单元格和格式化内容：
+                      - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 表3-2 季度财务报表
+      - !!python/object/apply:collections.OrderedDict
+        - - - title
+            - 4 章节结构示例
+          - - level
+            - 1
+          - - clean_title
+            - 章节结构示例
+          - - number
+            - '4'
+          - - content
+            - - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 本章展示不同级别的标题和章节结构。
+          - - subsections
+            - - !!python/object/apply:collections.OrderedDict
+                - - - title
+                    - 4.1 二级标题示例
+                  - - level
+                    - 2
+                  - - clean_title
+                    - 二级标题示例
+                  - - number
+                    - '4.1'
+                  - - content
+                    - - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 这是二级标题下的内容。二级标题通常用于划分一级标题下的主要部分。每个二级标题应该包含相关的内容，形成文档的层次结构。
+                  - - subsections
+                    - - !!python/object/apply:collections.OrderedDict
+                        - - - title
+                            - 4.1.1 三级标题示例
+                          - - level
+                            - 3
+                          - - clean_title
+                            - 三级标题示例
+                          - - number
+                            - 4.1.1
+                          - - content
+                            - - !!python/object/apply:collections.OrderedDict
+                                - - - type
+                                    - paragraph
+                                  - - text
+                                    - 这是四级标题下的内容。四级标题用于非常详细的内容分类，通常在复杂文档中使用。
+              - !!python/object/apply:collections.OrderedDict
+                - - - title
+                    - 4.2 另一个二级标题
+                  - - level
+                    - 2
+                  - - clean_title
+                    - 另一个二级标题
+                  - - number
+                    - '4.2'
+                  - - content
+                    - - !!python/object/apply:collections.OrderedDict
+                        - - - type
+                            - paragraph
+                          - - text
+                            - 这是另一个二级标题下的内容。通过使用不同级别的标题，可以创建清晰的文档结构，便于导航和阅读。
+      - !!python/object/apply:collections.OrderedDict
+        - - - title
+            - 5 特殊元素示例
+          - - level
+            - 1
+          - - clean_title
+            - 特殊元素示例
+          - - number
+            - '5'
+          - - content
+            - - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 下面是一个分隔线示例：
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - __________________________________________________
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 文档中通常会包含页眉和页脚，用于显示文档标题、页码、日期等信息。
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 文档中可以包含超链接，例如：
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 点击访问 Python官网。
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 文档中可以添加脚注来提供额外信息或引用来源。
+      - !!python/object/apply:collections.OrderedDict
+        - - - title
+            - 6 结论
+          - - level
+            - 1
+          - - clean_title
+            - 结论
+          - - number
+            - '6'
+          - - content
+            - - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 本文档展示了DOCX文档中可能包含的各种元素和格式，包括标题、段落、列表、表格等。这些元素将用于测试DOCX到YAML到DOCX的转换过程，验证转换的准确性和完整性。
+      - !!python/object/apply:collections.OrderedDict
+        - - - title
+            - 附录A：参考资料
+          - - level
+            - 1
+          - - clean_title
+            - 附录A：参考资料
+          - - content
+            - - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 1. Microsoft Word文档格式规范
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 2. Python-docx库文档
+              - !!python/object/apply:collections.OrderedDict
+                - - - type
+                    - paragraph
+                  - - text
+                    - 3. YAML格式规范
+  - - tables
+    - - !!python/object/apply:collections.OrderedDict
+        - - - index
+            - 0
+          - - caption
+            - 表1
+          - - header
+            - - 姓名
+              - 年龄
+              - 职业
+          - - rows
+            - - - 张三
+                - '25'
+                - 工程师
+              - - 李四
+                - '30'
+                - 设计师
+              - - 王五
+                - '35'
+                - 医生
+          - - row_count
+            - 4
+          - - column_count
+            - 3
+      - !!python/object/apply:collections.OrderedDict
+        - - - index
+            - 1
+          - - caption
+            - 表2
+          - - header
+            - - 季度
+              - 第一季度
+              - 第二季度
+              - 第三季度
+              - 第四季度
+          - - rows
+            - - - 销售额
+                - ￥10,000
+                - ￥12,500
+                - ￥15,000
+                - ￥20,000
+              - - 成本
+                - ￥6,000
+                - ￥7,500
+                - ￥9,000
+                - ￥12,000
+              - - 利润
+                - ￥4,000
+                - ￥5,000
+                - ￥6,000
+                - ￥8,000
+              - - 利润率
+                - 40%
+                - 40%
+                - 40%
+                - 40%
+          - - row_count
+            - 5
+          - - column_count
+            - 5

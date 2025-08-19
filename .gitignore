@@ -1,0 +1,50 @@
+# Python编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 生成的文档和图表
+tests/output/*.docx
+tests/output/charts/*.png
+tests/output/reports/*.docx
+
+# 临时文件
+tmp/
+.tmp/
+*.tmp
+*.bak
+*.swp
+*~
+
+# 环境文件
+.env
+.venv
+venv/
+ENV/
+
+# IDE和编辑器文件
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# 操作系统文件
+.DS_Store
+Thumbs.db

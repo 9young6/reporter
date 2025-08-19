@@ -1,0 +1,255 @@
+metadata:
+  date: '2022-11-09'
+  description: 空间站应用有效载荷通用设计要求文档
+  document_id: GB/T 42044—2022
+  title: 空间站应用有效载荷通用设计要求
+  version: '1.0'
+report_order:
+- section:
+  - enable_polishing: true
+    text: ICS 49.020 CCS V 04 中 华 人 民 共 和 国 国 家 标 准 GB/T 42044-2022 空间站应用有效载荷通用设计要求
+      General design requirements for utilization payloads of space station 2022-11-09发布
+      2023-06-01实施 国 家 市 场 监 督 管 理 总 局 国 家 标 准 化 管 理 委 员 会 发 布
+- '&id1':
+    content: ''
+    level: 1
+    title: 目 次
+    type: title
+- section:
+  - '*': id1
+  - enable_polishing: true
+    text: '[目录会自动生成,这里只是占位符]'
+- '&id2':
+    content: ''
+    level: 1
+    title: 前 言
+    type: title
+- section:
+  - '*': id2
+  - enable_polishing: true
+    text: 本文件按照GB/T 1.1-2020《标准化工作导则 第1部分:标准化文件的结构和起草规则》的规定起草. 请注意本文件的某些内容可能涉及专利.本文件的发布机构不承担识别专利的责任.
+      本文件由全国载人航天标准化技术委员会(SAC/TC 570)归口. 本文件起草单位:中国航天科技集团有限公司第五研究院、中国空间技术研究院、北京空间科技信息研究所
+      本文件主要起草人:张三、李四、王五、赵六、钱七、孙八 本文件为首次发布.
+- '&id3':
+    content: ''
+    level: 1
+    title: 空间站应用有效载荷通用设计要求
+    type: title
+- section:
+  - '*': id3
+- '&id4':
+    content: ''
+    level: 1
+    title: 范围
+    type: title
+- section:
+  - '*': id4
+  - enable_polishing: true
+    text: 本文件适用于空间站舱内外应用有效载荷的设计和验证.随货运飞船或载人飞船上行的有效载荷,随载人飞船下行的有效载荷,以及在货运飞船、载人飞船及货物气闸舱开展在轨实(试)验的有效载荷可参照使用.
+- '&id5':
+    content: ''
+    level: 1
+    title: 规范性引用文件
+    type: title
+- section:
+  - '*': id5
+  - enable_polishing: true
+    text: 下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款.其中,注日期的引用文件,仅该日期对应的版本适用于本文件;不注日期的引用文件,其最新版本(包括所有的修改单)适用于本文件.
+      GB/T 30114.1 空间科学及其应用术语 第1部分:基础通用 GB/T 34829 空间站应用有效载荷数据通信规范 GB/T 35439 空间站应用有效载荷安全性、可靠性与维修性保证通用要求
+      GB 50868 建筑工程容许振动标准
+- '&id6':
+    content: ''
+    level: 1
+    title: 术语和定义
+    type: title
+- section:
+  - '*': id6
+  - enable_polishing: true
+    text: 下列术语和定义适用于本文件.
+- '&id7':
+    content: ''
+    level: 2
+    title: 载荷接口 实现载荷与空间站之间机械、电气、数据及软件等互联的设备
+    type: title
+- section:
+  - '*': id7
+- '&id8':
+    content: ''
+    level: 2
+    title: 有效载荷 安装在空间站内外,开展空间科学研究、技术试验、地球观测、空间环境监测等应用任务的设备
+    type: title
+- section:
+  - '*': id8
+- '&id9':
+    content: ''
+    level: 1
+    title: 有效载荷分类
+    type: title
+- section:
+  - '*': id9
+  - enable_polishing: true
+    text: '有效载荷分类如下: 舱内载荷主要包括实验柜标准载荷单元(SPU)、实验柜标准抽屉单元(SDU)、舱内独立载荷、舱内标准单元载荷,其中: SPU:采用背板固定安装在舱内科学实验柜或舱内空置机柜内,具有标准接口和包络,用于实现特定科学实验目标的实验装置.SPU标准包络大小可为1倍、2倍或4倍单元;
+      SDU:采用标准导轨安装在舱内科学实验柜或舱内空置机柜内,具有标准接口和包络,用于实现特定科学实验目标的实验装置.SDU标准包络大小可为1倍、2倍或3倍单元;
+      舱外载荷主要包括舱外暴露平台标准载荷单元(ESU)、舱外独立载荷,其中:'
+- '&id10':
+    content: ''
+    level: 2
+    title: 舱内载荷
+    type: title
+- section:
+  - '*': id10
+- '&id11':
+    content: ''
+    level: 2
+    title: 舱外载荷
+    type: title
+- section:
+  - '*': id11
+- '&id12':
+    content: ''
+    level: 1
+    title: 设计依据
+    type: title
+- section:
+  - '*': id12
+- '&id13':
+    content: ''
+    level: 1
+    title: 设计原则
+    type: title
+- section:
+  - '*': id13
+  - enable_polishing: true
+    text: 安全性、可靠性高:正常和故障情况下不危及航天员的安全和健康,不影响航天器安全及其飞行任务,不影响其他系统正常工作;在保证功能和性能达到规定要求的条件下,尽量使用经过飞行试验验证的、成熟的产品、部件、元器件及设计技术.
+      应用效益最大化:符合应用任务需求,在满足安全要求的前提下,确保应用任务成功性,实现应用效益最大化. 资源利用率高:遵循轻小化、集成化、模块化设计思想,提高有效载荷对平台资源的利用率.
+- '&id14':
+    content: ''
+    level: 1
+    title: 机械设计要求
+    type: title
+- section:
+  - '*': id14
+- '&id15':
+    content: ''
+    level: 2
+    title: 有效载荷的机械设计应满足以下要求.
+    type: title
+- section:
+  - '*': id15
+- '&id16':
+    content: ''
+    level: 3
+    title: 有效载荷的结构设计应满足力学环境(包括静载、动载、冲击、声振、加速度、压差、压力等)和安装接口要求.
+    type: title
+- section:
+  - '*': id16
+- '&id17':
+    content: ''
+    level: 3
+    title: 有效载荷应采用相对刚性较大、质量分布均匀的结构设计,使其固有频率满足结构可靠性要求,避免模态耦合.
+    type: title
+- section:
+  - '*': id17
+- '&id18':
+    content: ''
+    level: 2
+    title: 固连接口
+    type: title
+- section:
+  - '*': id18
+  - enable_polishing: true
+    text: 表2 辐照度限值
+- '&id19':
+    content: ''
+    level: 1
+    title: 参考文献
+    type: title
+- section:
+  - '*': id19
+  - enable_polishing: true
+    text: '[1] ISO 9000:2015 质量管理体系 基础和术语 [2] ISO 9001:2015 质量管理体系 要求 [3] JB/T 8421-2013
+      飞行器结构用元器件使用工艺要求 [4] JB/T 8496-2011 航天器结构元件热处理规范'
+- '&id20':
+    content: ''
+    level: 1
+    title: 附录A (资料性) 空间站有效载荷典型实例
+    type: title
+- section:
+  - '*': id20
+  - enable_polishing: true
+    text: 本附录给出了空间站有效载荷的典型实例,供参考.
+- '&id21':
+    content: ''
+    level: 2
+    title: A.1 舱内有效载荷
+    type: title
+- section:
+  - '*': id21
+  - enable_polishing: true
+    text: '典型的舱内有效载荷包括: 材料科学研究设备:材料熔炼炉、生物反应器等; 生命科学研究设备:植物培养箱、动物饲养箱等; 空间技术试验设备:辐射环境探测仪、太空辐射测量仪等;
+      图A.1给出了舱内有效载荷的示例图. [此处添加图片]'
+- '&id22':
+    content: ''
+    level: 2
+    title: A.2 舱外有效载荷
+    type: title
+- section:
+  - '*': id22
+  - enable_polishing: true
+    text: '典型的舱外有效载荷包括: 天文观测设备:天文望远镜、γ射线探测器等; 地球观测设备:多光谱相机、高光谱成像仪等; 空间环境探测设备:空间粒子探测器、空间气象监测设备等;'
+- data:
+  - - SPU
+    - 1倍单元
+    - 437 mm*370 mm*190 mm
+    - <=30
+  - - SPU
+    - 2倍单元
+    - 437 mm*370 mm*380 mm
+    - <=60
+  - - SPU
+    - 4倍单元
+    - 437 mm*370 mm*760 mm
+    - <=120
+  - - SDU
+    - 1倍单元
+    - 437 mm*525 mm*220 mm
+    - <=30
+  - - SDU
+    - 2倍单元
+    - 437 mm*525 mm*440 mm
+    - <=60
+  - - SDU
+    - 3倍单元
+    - 437 mm*525 mm*660 mm
+    - <=90
+  description: 文档中的表格 1
+  headers:
+  - 舱内载荷规格
+  - 子规格
+  - 本体尺寸 (宽*深*高) mm
+  - 质量 kg
+  table_type: direct_data
+  title: 5. 表格应使用标准表格格式,包含表头和表号(如'表1 表格标题').
+  type: table
+- data:
+  - - 1000 s~10000 s
+    - '10'
+    - 100 s~1000 s
+    - '100'
+  - - 10 s~100 s
+    - '1000'
+    - 1 s~10 s
+    - '10000'
+  - - 0.1 s~1 s
+    - '100000'
+    - <0.1 s
+    - '1000000'
+  description: 文档中的表格 2
+  headers:
+  - 接触时间
+  - 辐照度限值 μW/cm²
+  - 接触时间
+  - 辐照度限值 μW/cm²
+  table_type: direct_data
+  title: 表2 辐照度限值
+  type: table

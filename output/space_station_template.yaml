@@ -1,0 +1,203 @@
+report_order:
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 空间站应用有效载荷通用设计要求
+  type: title
+- enable_polishing: true
+  text: GB/T 42044—2022
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 1 范围
+  type: title
+- enable_polishing: true
+  text: 这里是范围的内容描述。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 2 规范性引用文件
+  type: title
+- enable_polishing: true
+  text: 这里是规范性引用文件的内容描述。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 3 术语和定义
+  type: title
+- enable_polishing: true
+  text: 这里是术语和定义的内容描述。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 4 有效载荷分类
+  type: title
+- enable_polishing: true
+  text: 这里是有效载荷分类的内容描述。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 5 设计依据
+  type: title
+- enable_polishing: true
+  text: 这里是设计依据的内容描述。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 6 设计原则
+  type: title
+- enable_polishing: true
+  text: 这里是设计原则的内容描述。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 7 机械设计要求
+  type: title
+- enable_polishing: true
+  text: 这里是机械设计要求的内容描述。
+- &id001
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 7.1 子章节1
+  type: title
+- section:
+  - *id001
+  - enable_polishing: true
+    text: 这里是7.1子章节的内容描述。
+- &id002
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 7.2 子章节2
+  type: title
+- section:
+  - *id002
+  - enable_polishing: true
+    text: 这里是7.2子章节的内容描述。
+  - enable_polishing: true
+    text: 这里是供电设计要求的内容描述。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 8 供电设计要求
+  type: title
+- &id003
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 8.1 子章节1
+  type: title
+- section:
+  - *id003
+  - enable_polishing: true
+    text: 这里是8.1子章节的内容描述。
+- &id004
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 8.2 子章节2
+  type: title
+- section:
+  - *id004
+  - enable_polishing: true
+    text: 这里是8.2子章节的内容描述。
+  - enable_polishing: true
+    text: 这里是信息与测控设计要求的内容描述。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 9 信息与测控设计要求
+  type: title
+- &id005
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 9.1 子章节1
+  type: title
+- section:
+  - *id005
+  - enable_polishing: true
+    text: 这里是9.1子章节的内容描述。
+- &id006
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 9.2 子章节2
+  type: title
+- section:
+  - *id006
+  - enable_polishing: true
+    text: 这里是9.2子章节的内容描述。
+  - enable_polishing: true
+    text: 这里是气体接口设计要求的内容描述。
+  - enable_polishing: true
+    text: 这里是环境设计要求的内容描述。
+  - enable_polishing: true
+    text: 这里是安全设计要求的内容描述。
+  - enable_polishing: true
+    text: 这里是可靠性设计要求的内容描述。
+  - enable_polishing: true
+    text: 这里是维修性设计要求的内容描述。
+  - enable_polishing: true
+    text: 这里是测试性设计要求的内容描述。
+  - enable_polishing: true
+    text: 这里是电磁兼容性设计要求的内容描述。
+  - enable_polishing: true
+    text: 这里是工效学设计要求的内容描述。
+  - enable_polishing: true
+    text: 这里是医学设计要求的内容描述。
+  - enable_polishing: true
+    text: 这里是验证要求的内容描述。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 10 气体接口设计要求
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 11 环境设计要求
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 12 安全设计要求
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 13 可靠性设计要求
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 14 维修性设计要求
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 15 测试性设计要求
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 16 电磁兼容性设计要求
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 17 工效学设计要求
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 18 医学设计要求
+  type: title
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 19 验证要求
+  type: title
+- &id007
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 19.1 子章节1
+  type: title
+- section:
+  - *id007
+  - enable_polishing: true
+    text: 这里是19.1子章节的内容描述。
+- &id008
+  content: 'TODO: 添加章节内容描述'
+  level: 2
+  title: 19.2 子章节2
+  type: title
+- section:
+  - *id008
+  - enable_polishing: true
+    text: 这里是19.2子章节的内容描述。
+  - table:
+    - columns:
+      - 舱内载荷规格
+      - 舱内载荷规格
+      - 本体尺寸(宽×深×高)mm
+      - 质量kg
+      condition: ''
+      description: 数据表格 - 表1
+      table_name: table_1
+      type: direct_query

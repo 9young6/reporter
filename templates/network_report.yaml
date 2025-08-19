@@ -1,0 +1,198 @@
+charts:
+  availability_chart:
+    description: 网络设备可用性随时间变化趋势
+    image_variable: availability_image
+    title: 设备可用性趋势
+    type: line
+    x_label: 时间
+    y_label: 可用性(%)
+  bandwidth_usage_chart:
+    description: 网络设备带宽利用率随时间变化趋势
+    image_variable: bandwidth_usage_image
+    title: 带宽利用率趋势
+    type: line
+    x_label: 时间
+    y_label: 利用率(%)
+  device_status_chart:
+    description: 各网络设备运行状态占比
+    image_variable: device_status_image
+    title: 设备状态分布
+    type: pie
+  fault_distribution_chart:
+    description: 不同类型故障的分布情况
+    image_variable: fault_distribution_image
+    title: 故障类型分布
+    type: pie
+  packet_loss_chart:
+    description: 网络设备丢包率随时间变化趋势
+    image_variable: packet_loss_image
+    title: 丢包率趋势
+    type: line
+    x_label: 时间
+    y_label: 丢包率(%)
+  response_time_chart:
+    description: 网络设备响应时间随时间变化趋势
+    image_variable: response_time_image
+    title: 响应时间趋势
+    type: line
+    x_label: 时间
+    y_label: 响应时间(ms)
+  security_event_chart:
+    description: 安全事件发生次数随时间变化趋势
+    image_variable: security_event_image
+    title: 安全事件趋势
+    type: line
+    x_label: 时间
+    y_label: 事件数
+report:
+  author: 网络运维团队
+  created_date: '2024-05-01'
+  title: 网络设备巡检报告
+  version: '1.0'
+sections:
+- charts:
+  - device_status_chart
+  content: '本报告对{period}的网络设备运行状况进行分析，共检查了{device_count}台网络设备。报告生成日期：{report_date}。
+
+
+    网络整体运行状况{overall_status}，平均可用性为{avg_availability}，平均响应时间为{avg_response_time}。以下是详细分析。'
+  subsections: []
+  tables:
+  - device_summary_table
+  title: 1. 概述
+- content: 本章节提供了所有被监控网络设备的基本信息。
+  subsections: []
+  tables:
+  - device_info_table
+  title: 2. 网络设备清单
+- charts:
+  - availability_chart
+  content: 本章节对网络设备的可用性进行分析。系统平均可用性为{avg_availability}。
+  subsections: []
+  tables:
+  - availability_stats_table
+  title: 3. 可用性分析
+- content: 本章节对网络设备的性能指标进行分析，包括响应时间、带宽利用率和丢包率等。
+  subsections:
+  - charts:
+    - response_time_chart
+    content: 平均响应时间为{avg_response_time}。
+    tables:
+    - response_time_table
+    title: 4.1 响应时间
+  - charts:
+    - bandwidth_usage_chart
+    content: 平均带宽利用率为{avg_bandwidth_usage}。
+    tables:
+    - bandwidth_table
+    title: 4.2 带宽利用率
+  - charts:
+    - packet_loss_chart
+    content: 平均丢包率为{avg_packet_loss}。
+    tables:
+    - packet_loss_table
+    title: 4.3 丢包率
+  title: 4. 性能分析
+- charts:
+  - fault_distribution_chart
+  content: 本章节对{period}内发生的网络故障进行分析。
+  subsections: []
+  tables:
+  - fault_table
+  title: 5. 故障分析
+- charts:
+  - security_event_chart
+  content: 本章节对网络安全事件进行分析。
+  subsections: []
+  tables:
+  - security_event_table
+  title: 6. 安全分析
+- content: 本章节提供网络运行中发现的问题和优化建议。
+  subsections: []
+  tables:
+  - recommendation_table
+  title: 7. 建议与优化
+tables:
+  availability_stats_table:
+    columns:
+    - 设备名称
+    - 可用性(%)
+    - 宕机次数
+    - 总宕机时间(分钟)
+    data_variable: availability_data
+    title: 设备可用性统计
+  bandwidth_table:
+    columns:
+    - 设备名称
+    - 接口
+    - 平均利用率(%)
+    - 峰值利用率(%)
+    - 总流量(GB)
+    data_variable: bandwidth_data
+    title: 带宽利用率统计
+  device_info_table:
+    columns:
+    - 设备名称
+    - 设备类型
+    - IP地址
+    - 位置
+    - 型号
+    - 固件版本
+    - 状态
+    data_variable: device_info_data
+    title: 网络设备清单
+  device_summary_table:
+    columns:
+    - 设备类型
+    - 数量
+    - 正常率
+    - 故障数
+    data_variable: device_summary_data
+    title: 网络设备概况
+  fault_table:
+    columns:
+    - 故障ID
+    - 设备名称
+    - 故障类型
+    - 发生时间
+    - 恢复时间
+    - 持续时间
+    - 影响范围
+    - 处理方式
+    data_variable: fault_data
+    title: 故障记录
+  packet_loss_table:
+    columns:
+    - 设备名称
+    - 平均丢包率(%)
+    - 最大丢包率(%)
+    - 丢包时段
+    data_variable: packet_loss_data
+    title: 丢包率统计
+  recommendation_table:
+    columns:
+    - 问题描述
+    - 严重程度
+    - 建议措施
+    - 预期效果
+    data_variable: recommendation_data
+    title: 优化建议
+  response_time_table:
+    columns:
+    - 设备名称
+    - 平均响应时间(ms)
+    - 最小响应时间(ms)
+    - 最大响应时间(ms)
+    data_variable: response_time_data
+    title: 响应时间统计
+  security_event_table:
+    columns:
+    - 事件ID
+    - 设备名称
+    - 事件类型
+    - 发生时间
+    - 危险等级
+    - 处理状态
+    - 处理方式
+    data_variable: security_event_data
+    title: 安全事件记录

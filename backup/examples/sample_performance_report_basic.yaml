@@ -1,0 +1,77 @@
+report_order:
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 系统性能监控报告
+  type: title
+- enable_polishing: true
+  text: 本报告基于2024年5月1日至5月2日期间的系统遥测数据，分析系统各项性能指标的变化趋势和统计特征。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 1. 报告概述
+  type: title
+- enable_polishing: true
+  text: 分析时间段：2024年5月1日 00:00:00 至 2024年5月2日 23:59:59
+  type: time_info
+- enable_polishing: true
+  text: 本报告涵盖了CPU使用率、内存占用率、磁盘I/O等关键遥测指标。遥测代号包括：TM001（CPU使用率）、TM002（内存使用率）、TM003（磁盘I/O）。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 2. 遥测数据统计分析
+  type: title
+- enable_polishing: true
+  text: 以下表格展示了监控期间各遥测参数的统计信息：
+- enable_polishing: true
+  text: 数据完整性检查：在分析期间，所有遥测代号的数据采集率均达到99%以上，数据质量良好。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 3. 数据趋势分析
+  type: title
+- table:
+  - description: 遥测数据统计表 - 本章节通过图表形式展示遥测数据TM001、TM002、TM003的时间序列变化趋势，帮助识别数据模式...
+    end_time: '2024-05-02T23:59:59'
+    start_time: '2024-05-01T00:00:00'
+    telemetry_codes: TM001,TM002,TM003
+    type: range_query
+- enable_polishing: true
+  text: 图表1：遥测数据趋势图
+- enable_polishing: true
+  text: '[此处应插入遥测数据趋势图表]'
+- enable_polishing: true
+  text: 从趋势图可以看出，系统性能在监控期间保持稳定，各项指标均在正常范围内波动。
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 4. 系统配置信息
+  type: title
+- enable_polishing: true
+  text: 以下为系统相关的配置和状态信息：
+- content: 'TODO: 添加章节内容描述'
+  level: 1
+  title: 5. 分析结论
+  type: title
+- enable_polishing: true
+  text: 根据本次分析，系统运行状态良好，各项遥测指标均在预期范围内。建议继续保持当前监控策略，并关注TM003指标的波动情况。
+- enable_polishing: true
+  text: 报告生成完成。如有疑问或需要进一步分析，请联系系统管理员。本报告为自动生成，数据截止到报告生成时间。
+- table:
+  - columns:
+    - 遥测代号
+    - 数据点数
+    - 最大值
+    - 最小值
+    - 平均值
+    - 标准差
+    - 最新值
+    description: 遥测数据表格 - 表2
+    end_time: '2024-05-02T23:59:59'
+    start_time: '2024-05-01T00:00:00'
+    telemetry_codes: TM001,TM002,TM003
+    type: range_query
+- table:
+  - columns:
+    - 配置项
+    - 配置值
+    - 说明
+    condition: status = 'active'
+    description: 配置信息表格 - 表3
+    table_name: system_config
+    type: direct_query

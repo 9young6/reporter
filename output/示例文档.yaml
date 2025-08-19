@@ -1,0 +1,693 @@
+metadata:
+  date: '2023-06-01'
+  description: 由DOCX转换生成的YAML配置，基于空间站应用有效载荷通用设计要求
+  document_id: GB/T 35439 空间站应用有效载荷安全性、可靠性与维修性保证通用要求
+  title: 空间站应用有效载荷通用设计要求
+  version: '1.0'
+report_order:
+- '&id0':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: ICS 49.020
+    type: title
+- '&id1':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: CCS V 04
+    type: title
+- section:
+  - '*': id0
+- '&id3':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: GB/T 42044-2022
+    type: title
+- section:
+  - '*': id1
+  - enable_polishing: true
+    text: 中 华 人 民 共 和 国 国 家 标 准
+- '&id5':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 目 次
+    type: title
+- section:
+  - '*': id3
+  - enable_polishing: true
+    text: 空间站应用有效载荷通用设计要求 General design requirements for utilization payloads of
+      space station 2022-11-09发布 2023-06-01实施 国 家 市 场 监 督 管 理 总 局 国 家 标 准 化 管 理 委
+      员 会 发 布
+- '&id7':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 前 言
+    type: title
+- section:
+  - '*': id5
+- '&id9':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 本文件由全国载人航天标准化技术委员会(SAC/TC 570)归口.
+    type: title
+- section:
+  - '*': id7
+  - enable_polishing: true
+    text: 本文件按照GB/T 1.1-2020《标准化工作导则 第1部分:标准化文件的结构和起草规则》的规定起草.
+  - enable_polishing: true
+    text: 请注意本文件的某些内容可能涉及专利.本文件的发布机构不承担识别专利的责任.
+- '&id11':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 范围
+    type: title
+- section:
+  - '*': id9
+  - enable_polishing: true
+    text: 本文件起草单位:中国航天科技集团有限公司第五研究院、中国空间技术研究院、北京空间科技信息研究所 本文件主要起草人:张三、李四、王五、赵六、钱七、孙八
+      本文件为首次发布.
+- '&id13':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 规范性引用文件
+    type: title
+- section:
+  - '*': id11
+  - enable_polishing: true
+    text: 本文件适用于空间站舱内外应用有效载荷的设计和验证.随货运飞船或载人飞船上行的有效载荷,随载人飞船下行的有效载荷,以及在货运飞船、载人飞船及货物气闸舱开展在轨实(试)验的有效载荷可参照使用.
+- '&id15':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: GB/T 30114.1 空间科学及其应用术语 第1部分:基础通用
+    type: title
+- section:
+  - '*': id13
+  - enable_polishing: true
+    text: 下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款.其中,注日期的引用文件,仅该日期对应的版本适用于本文件;不注日期的引用文件,其最新版本(包括所有的修改单)适用于本文件.
+- '&id17':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: GB/T 34829 空间站应用有效载荷数据通信规范
+    type: title
+- section:
+  - '*': id15
+- '&id19':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: GB/T 35439 空间站应用有效载荷安全性、可靠性与维修性保证通用要求
+    type: title
+- section:
+  - '*': id17
+- '&id21':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: GB 50868 建筑工程容许振动标准
+    type: title
+- section:
+  - '*': id19
+- '&id23':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 术语和定义
+    type: title
+- section:
+  - '*': id21
+- '&id25':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 1 载荷接口 实现载荷与空间站之间机械、电气、数据及软件等互联的设备
+    type: title
+- section:
+  - '*': id23
+  - enable_polishing: true
+    text: 下列术语和定义适用于本文件.
+- '&id27':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 2 有效载荷 安装在空间站内外,开展空间科学研究、技术试验、地球观测、空间环境监测等应用任务的设备
+    type: title
+- section:
+  - '*': id25
+- '&id29':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 有效载荷分类
+    type: title
+- section:
+  - '*': id27
+- '&id31':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: '有效载荷分类如下:'
+    type: title
+- section:
+  - '*': id29
+- '&id33':
+    content: 'TODO: 添加章节内容描述'
+    level: 3
+    title: '舱内载荷主要包括实验柜标准载荷单元(SPU)、实验柜标准抽屉单元(SDU)、舱内独立载荷、舱内标准单元载荷,其中:'
+    type: title
+- section:
+  - '*': id31
+- '&id35':
+    content: 'TODO: 添加章节内容描述'
+    level: 4
+    title: '舱外载荷主要包括舱外暴露平台标准载荷单元(ESU)、舱外独立载荷,其中:'
+    type: title
+- section:
+  - '*': id33
+  - enable_polishing: true
+    text: 1) SPU:采用背板固定安装在舱内科学实验柜或舱内空置机柜内,具有标准接口和包络,用于实现特定科学实验目标的实验装置.SPU标准包络大小可为1倍、2倍或4倍单元;
+      2) SDU:采用标准导轨安装在舱内科学实验柜或舱内空置机柜内,具有标准接口和包络,用于实现特定科学实验目标的实验装置.SDU标准包络大小可为1倍、2倍或3倍单元;
+- '&id37':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: 1 舱内载荷
+    type: title
+- section:
+  - '*': id35
+- '&id39':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: 2 舱外载荷
+    type: title
+- section:
+  - '*': id37
+- '&id41':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 设计依据
+    type: title
+- section:
+  - '*': id39
+- '&id43':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 设计原则
+    type: title
+- section:
+  - '*': id41
+- '&id45':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: 安全性、可靠性高:正常和故障情况下不危及航天员的安全和健康,不影响航天器安全及其飞行任务,不影响其他系统正常工作;在保证功能和性能达到规定要求的条件下,尽量使用经过飞行试验验证的、成熟的产品、部件、元器件及设计技术.
+    type: title
+- section:
+  - '*': id43
+- '&id47':
+    content: 'TODO: 添加章节内容描述'
+    level: 3
+    title: 应用效益最大化:符合应用任务需求,在满足安全要求的前提下,确保应用任务成功性,实现应用效益最大化.
+    type: title
+- section:
+  - '*': id45
+- '&id49':
+    content: 'TODO: 添加章节内容描述'
+    level: 4
+    title: 资源利用率高:遵循轻小化、集成化、模块化设计思想,提高有效载荷对平台资源的利用率.
+    type: title
+- section:
+  - '*': id47
+- '&id51':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 机械设计要求
+    type: title
+- section:
+  - '*': id49
+- '&id53':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: 有效载荷的机械设计应满足以下要求.
+    type: title
+- section:
+  - '*': id51
+- '&id55':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 1.1 有效载荷的结构设计应满足力学环境(包括静载、动载、冲击、声振、加速度、压差、压力等)和安装接口要求.
+    type: title
+- section:
+  - '*': id53
+- '&id57':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 1.2 有效载荷应采用相对刚性较大、质量分布均匀的结构设计,使其固有频率满足结构可靠性要求,避免模态耦合.
+    type: title
+- section:
+  - '*': id55
+- '&id59':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: 2 固连接口
+    type: title
+- section:
+  - '*': id57
+- '&id61':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 参考文献
+    type: title
+- section:
+  - '*': id59
+  - enable_polishing: true
+    text: 表2 辐照度限值
+- '&id63':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: '[1] ISO 9000:2015 质量管理体系 基础和术语'
+    type: title
+- section:
+  - '*': id61
+- '&id65':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: '[2] ISO 9001:2015 质量管理体系 要求'
+    type: title
+- section:
+  - '*': id63
+- '&id67':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: '[3] JB/T 8421-2013 飞行器结构用元器件使用工艺要求'
+    type: title
+- section:
+  - '*': id65
+- '&id69':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: '[4] JB/T 8496-2011 航天器结构元件热处理规范'
+    type: title
+- section:
+  - '*': id67
+- '&id71':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 附录A (资料性) 空间站有效载荷典型实例
+    type: title
+- section:
+  - '*': id69
+- '&id73':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: A.1 舱内有效载荷
+    type: title
+- section:
+  - '*': id71
+  - enable_polishing: true
+    text: 本附录给出了空间站有效载荷的典型实例,供参考.
+- '&id75':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: '典型的舱内有效载荷包括:'
+    type: title
+- section:
+  - '*': id73
+- '&id77':
+    content: 'TODO: 添加章节内容描述'
+    level: 3
+    title: 材料科学研究设备:材料熔炼炉、生物反应器等;
+    type: title
+- section:
+  - '*': id75
+- '&id79':
+    content: 'TODO: 添加章节内容描述'
+    level: 4
+    title: 生命科学研究设备:植物培养箱、动物饲养箱等;
+    type: title
+- section:
+  - '*': id77
+- '&id81':
+    content: 'TODO: 添加章节内容描述'
+    level: 5
+    title: 空间技术试验设备:辐射环境探测仪、太空辐射测量仪等;
+    type: title
+- section:
+  - '*': id79
+- '&id83':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 图A.1给出了舱内有效载荷的示例图.
+    type: title
+- section:
+  - '*': id81
+- '&id85':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: A.2 舱外有效载荷
+    type: title
+- section:
+  - '*': id83
+  - enable_polishing: true
+    text: '[此处添加图片]'
+- '&id87':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: '典型的舱外有效载荷包括:'
+    type: title
+- section:
+  - '*': id85
+- '&id89':
+    content: 'TODO: 添加章节内容描述'
+    level: 3
+    title: 天文观测设备:天文望远镜、γ射线探测器等;
+    type: title
+- section:
+  - '*': id87
+- '&id91':
+    content: 'TODO: 添加章节内容描述'
+    level: 4
+    title: 地球观测设备:多光谱相机、高光谱成像仪等;
+    type: title
+- section:
+  - '*': id89
+- '&id93':
+    content: 'TODO: 添加章节内容描述'
+    level: 5
+    title: 空间环境探测设备:空间粒子探测器、空间气象监测设备等;
+    type: title
+- section:
+  - '*': id91
+- '&id95':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 模板使用说明
+    type: title
+- section:
+  - '*': id93
+- '&id97':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 此模板专为生成空间站应用有效载荷通用设计要求文档而设计,遵循了GB/T 42044-2022的结构和格式.
+    type: title
+- section:
+  - '*': id95
+- '&id99':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 使用此模板时,请保留文档的整体结构和格式,包括标题编号、段落样式和表格格式,只替换具体内容.
+    type: title
+- section:
+  - '*': id97
+- '&id101':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: '文档标题层次:'
+    type: title
+- section:
+  - '*': id99
+- '&id103':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: '列表项编号格式:'
+    type: title
+- section:
+  - '*': id101
+  - enable_polishing: true
+    text: '- 二级标题格式:''1.1 标题'''
+- '&id105':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 表格应使用标准表格格式,包含表头和表号(如'表1 表格标题').
+    type: title
+- section:
+  - '*': id103
+  - enable_polishing: true
+    text: '- 二级列表项使用数字编号:''1) 内容'''
+- '&id107':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 引用文件和参考文献应按照标准格式列出.
+    type: title
+- section:
+  - '*': id105
+- '&id109':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 术语和定义应使用标准格式:'3.1 术语名称 定义内容'.
+    type: title
+- section:
+  - '*': id107
+- '&id111':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 使用按照本模板编写的文档,可以被YAML提取工具以更高的准确率解析.
+    type: title
+- section:
+  - '*': id109
+- '&id113':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: 符号和格式说明
+    type: title
+- section:
+  - '*': id111
+- '&id115':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 图A.1:附录中图片编号格式
+    type: title
+- section:
+  - '*': id113
+- '&id117':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: 文档格式检查清单
+    type: title
+- section:
+  - '*': id115
+  - enable_polishing: true
+    text: -:使用中文破折号,不要使用连字符- ……:使用中文省略号 ※:特别注意事项标记
+- '&id119':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: GB/T 30114.1界定的术语和定义适用于本文件.
+    type: title
+- section:
+  - '*': id117
+  - enable_polishing: true
+    text: □ 文档标题和编号正确 □ 段落编号连续完整 □ 表格格式统一 □ 引用文件格式正确 □ 术语定义格式统一 □ 列表项格式正确 □ 空白行和缩进设置合理
+      本文件规定了空间站应用有效载荷的设计依据、设计原则、有效载荷分类、有效载荷通用设计及验证要求.
+- '&id121':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 3 有效载荷分系统 空间站应用任务系统的组成部分,由有效载荷和地面支持设备组成
+    type: title
+- section:
+  - '*': id119
+- '&id123':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 4 有效载荷舱外管理设备 安装在空间站舱外,用于实现对舱外有效载荷的电源分配、数据管理、热控制等功能的设备
+    type: title
+- section:
+  - '*': id121
+  - enable_polishing: true
+    text: '- 一级标题格式:''1 标题''(数字与标题文本之间有空格)'
+- '&id125':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 5 标准接口 空间站为有效载荷提供的标准化的机械、电气、数据、软件等接口
+    type: title
+- section:
+  - '*': id123
+  - enable_polishing: true
+    text: '- 三级标题格式:''1.1.1 标题'''
+- '&id127':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: 实验柜标准载荷单元(SPU):采用背板固定安装在舱内科学实验柜或舱内空置机柜内,具有标准接口和包络,用于实现特定科学实验目标的实验装置;
+    type: title
+- section:
+  - '*': id125
+  - enable_polishing: true
+    text: '- 一级列表项使用字母编号:''a) 内容'' 舱内载荷主要用于在空间站舱内开展空间科学研究、技术试验和应用等任务.根据安装方式和接口特点,舱内载荷可分为:'
+- '&id129':
+    content: 'TODO: 添加章节内容描述'
+    level: 3
+    title: 实验柜标准抽屉单元(SDU):采用标准导轨安装在舱内科学实验柜或舱内空置机柜内,具有标准接口和包络,用于实现特定科学实验目标的实验装置;
+    type: title
+- section:
+  - '*': id127
+- '&id131':
+    content: 'TODO: 添加章节内容描述'
+    level: 4
+    title: 舱内独立载荷:不安装在实验柜内,独立安装在舱内其他位置的载荷;
+    type: title
+- section:
+  - '*': id129
+- '&id133':
+    content: 'TODO: 添加章节内容描述'
+    level: 5
+    title: 舱内标准单元载荷:安装在舱内标准接口板上的载荷.
+    type: title
+- section:
+  - '*': id131
+- '&id135':
+    content: 'TODO: 添加章节内容描述'
+    level: 6
+    title: 舱外暴露平台标准载荷单元(ESU):安装在舱外暴露平台上,具有标准接口和包络,用于实现特定科学实验目标的实验装置;
+    type: title
+- section:
+  - '*': id133
+  - enable_polishing: true
+    text: '舱外载荷主要用于在空间站舱外开展空间科学研究、技术试验、地球观测等任务.根据安装方式和接口特点,舱外载荷可分为:'
+- '&id137':
+    content: 'TODO: 添加章节内容描述'
+    level: 7
+    title: 舱外独立载荷:不安装在舱外暴露平台上,独立安装在舱外其他位置的载荷.
+    type: title
+- section:
+  - '*': id135
+- '&id139':
+    content: 'TODO: 添加章节内容描述'
+    level: 8
+    title: 研制任务书:明确有效载荷的研制目标、主要技术指标、研制进度等要求;
+    type: title
+- section:
+  - '*': id137
+  - enable_polishing: true
+    text: 空间站应用有效载荷的主要设计依据为研制任务书、研制技术要求、接口要求和设计规范.
+- '&id141':
+    content: 'TODO: 添加章节内容描述'
+    level: 9
+    title: 研制技术要求:明确有效载荷的功能、性能、可靠性、安全性、环境适应性等技术要求;
+    type: title
+- section:
+  - '*': id139
+- '&id143':
+    content: 'TODO: 添加章节内容描述'
+    level: 10
+    title: 接口要求:明确有效载荷与空间站之间的机械、电气、数据、软件等接口要求;
+    type: title
+- section:
+  - '*': id141
+- '&id145':
+    content: 'TODO: 添加章节内容描述'
+    level: 11
+    title: 设计规范:包括国家标准、行业标准、企业标准等相关设计规范.
+    type: title
+- section:
+  - '*': id143
+- '&id147':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: '空间站应用有效载荷的设计原则如下:'
+    type: title
+- section:
+  - '*': id145
+- '&id149':
+    content: 'TODO: 添加章节内容描述'
+    level: 3
+    title: 操作便捷性好:便于航天员操作,减轻航天员工作负荷.
+    type: title
+- section:
+  - '*': id147
+- '&id151':
+    content: 'TODO: 添加章节内容描述'
+    level: 4
+    title: 维修性好:便于在轨维修、更换和升级.
+    type: title
+- section:
+  - '*': id149
+- '&id153':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 2.1 有效载荷的固连接口应兼容空间站提供的标准接口.
+    type: title
+- section:
+  - '*': id151
+- '&id155':
+    content: 'TODO: 添加章节内容描述'
+    level: 2
+    title: '有效载荷的固连接口应满足以下要求:'
+    type: title
+- section:
+  - '*': id153
+- '&id157':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 2.2 有效载荷的固连接口应便于航天员操作.
+    type: title
+- section:
+  - '*': id155
+- '&id159':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 表格示例
+    type: title
+- section:
+  - '*': id157
+- '&id161':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 2.3 有效载荷的固连接口应具有足够的强度和刚度,能够承受预期的载荷.
+    type: title
+- section:
+  - '*': id159
+- '&id163':
+    content: 'TODO: 添加章节内容描述'
+    level: 1
+    title: 2.4 有效载荷的固连接口应考虑热膨胀系数匹配问题,避免因温度变化导致的应力集中.
+    type: title
+- section:
+  - '*': id161
+  - enable_polishing: true
+    text: 表1 舱内载荷规格参数
+- data:
+  - - SPU
+    - 1倍单元
+    - 437 mm×370 mm×190 mm
+    - ≤30
+  - - SPU
+    - 2倍单元
+    - 437 mm×370 mm×380 mm
+    - ≤60
+  - - SPU
+    - 4倍单元
+    - 437 mm×370 mm×760 mm
+    - ≤120
+  - - SDU
+    - 1倍单元
+    - 437 mm×525 mm×220 mm
+    - ≤30
+  - - SDU
+    - 2倍单元
+    - 437 mm×525 mm×440 mm
+    - ≤60
+  - - SDU
+    - 3倍单元
+    - 437 mm×525 mm×660 mm
+    - ≤90
+  description: 文档中的表格 1
+  headers:
+  - 舱内载荷规格
+  - 子规格
+  - 本体尺寸 (宽×深×高) mm
+  - 质量 kg
+  table_type: direct_data
+  title: 表1、表2:表格编号应连续
+  type: table
+- data:
+  - - 1000 s~10000 s
+    - '10'
+    - 100 s~1000 s
+    - '100'
+  - - 10 s~100 s
+    - '1000'
+    - 1 s~10 s
+    - '10000'
+  - - 0.1 s~1 s
+    - '100000'
+    - <0.1 s
+    - '1000000'
+  description: 文档中的表格 2
+  headers:
+  - 接触时间
+  - 辐照度限值 μW/cm²
+  - 接触时间
+  - 辐照度限值 μW/cm²
+  table_type: direct_data
+  title: 表2 辐照度限值
+  type: table
+- section:
+  - '*': id163

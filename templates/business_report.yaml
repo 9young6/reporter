@@ -1,0 +1,260 @@
+charts:
+  business_status_chart:
+    description: 各业务运行状态占比
+    image_variable: business_status_image
+    title: 业务状态分布
+    type: pie
+  concurrent_users_chart:
+    description: 并发用户数随时间变化趋势
+    image_variable: concurrent_users_image
+    title: 并发用户趋势
+    type: line
+    x_label: 时间
+    y_label: 并发用户数
+  incident_distribution_chart:
+    description: 不同类型故障的分布情况
+    image_variable: incident_distribution_image
+    title: 故障类型分布
+    type: pie
+  key_metrics_chart:
+    description: 各关键指标达成率对比
+    image_variable: key_metrics_image
+    title: 关键指标达成率
+    type: bar
+    x_label: 指标名称
+    y_label: 达成率(%)
+  response_time_chart:
+    description: 业务响应时间随时间变化趋势
+    image_variable: response_time_image
+    title: 响应时间趋势
+    type: line
+    x_label: 时间
+    y_label: 响应时间(ms)
+  throughput_chart:
+    description: 业务吞吐量随时间变化趋势
+    image_variable: throughput_image
+    title: 吞吐量趋势
+    type: line
+    x_label: 时间
+    y_label: 吞吐量(TPS)
+  transaction_distribution_chart:
+    description: 各业务类型交易量占比
+    image_variable: transaction_distribution_image
+    title: 交易量分布
+    type: pie
+  transaction_trend_chart:
+    description: 业务交易量随时间变化趋势
+    image_variable: transaction_trend_image
+    title: 交易量趋势
+    type: line
+    x_label: 时间
+    y_label: 交易量
+  user_activity_chart:
+    description: DAU与MAU随时间变化趋势
+    image_variable: user_activity_image
+    title: 用户活跃度趋势
+    type: line
+    x_label: 时间
+    y_label: 用户数
+  user_distribution_chart:
+    description: 不同用户群体占比
+    image_variable: user_distribution_image
+    title: 用户分布
+    type: pie
+  user_growth_chart:
+    description: 用户数量随时间变化趋势
+    image_variable: user_growth_image
+    title: 用户增长趋势
+    type: line
+    x_label: 时间
+    y_label: 用户数
+  user_retention_chart:
+    description: 不同时间点用户留存率趋势
+    image_variable: user_retention_image
+    title: 用户留存率趋势
+    type: line
+    x_label: 时间
+    y_label: 留存率(%)
+report:
+  author: 业务分析部
+  created_date: '2024-05-01'
+  title: 业务运营分析报告
+  version: '1.0'
+sections:
+- charts:
+  - business_status_chart
+  content: '本报告对{period}的业务运营情况进行分析，覆盖{business_count}项核心业务。报告生成日期：{report_date}。
+
+
+    业务整体运行状况{overall_status}，平均业务可用性为{business_availability}，客户满意度为{customer_satisfaction}。以下是详细分析。'
+  subsections: []
+  tables:
+  - business_summary_table
+  title: 1. 报告概述
+- charts:
+  - key_metrics_chart
+  content: 本章节提供业务关键指标的概览。
+  subsections: []
+  tables:
+  - key_metrics_table
+  title: 2. 业务指标概览
+- charts:
+  - transaction_trend_chart
+  - transaction_distribution_chart
+  content: 本章节对业务交易量进行分析。{period}总交易量为{total_transactions}，同比{yoy_growth}，环比{mom_growth}。
+  subsections: []
+  tables:
+  - transaction_stats_table
+  title: 3. 业务量分析
+- content: 本章节对业务系统的性能指标进行分析，包括响应时间、吞吐量和并发用户数等。
+  subsections:
+  - charts:
+    - response_time_chart
+    content: 平均响应时间为{avg_response_time}，比上期{response_time_change}。
+    tables:
+    - response_time_table
+    title: 4.1 响应时间
+  - charts:
+    - throughput_chart
+    content: 平均吞吐量为{avg_throughput}，比上期{throughput_change}。
+    tables:
+    - throughput_table
+    title: 4.2 吞吐量
+  - charts:
+    - concurrent_users_chart
+    content: 平均并发用户数为{avg_concurrent_users}，峰值为{peak_concurrent_users}。
+    tables:
+    - concurrent_users_table
+    title: 4.3 并发用户
+  title: 4. 性能分析
+- charts:
+  - user_distribution_chart
+  content: 本章节对用户行为和特征进行分析。
+  subsections:
+  - charts:
+    - user_growth_chart
+    content: 本期新增用户{new_users}，总用户数达到{total_users}。
+    title: 5.1 用户增长
+  - charts:
+    - user_activity_chart
+    content: 日活跃用户(DAU)为{dau}，月活跃用户(MAU)为{mau}，DAU/MAU比率为{dau_mau_ratio}。
+    title: 5.2 用户活跃度
+  - charts:
+    - user_retention_chart
+    content: 新用户次日留存率为{day1_retention}，7日留存率为{day7_retention}，30日留存率为{day30_retention}。
+    tables:
+    - user_retention_table
+    title: 5.3 用户留存
+  tables:
+  - user_stats_table
+  title: 5. 用户分析
+- charts:
+  - incident_distribution_chart
+  content: 本章节对{period}内发生的业务异常与故障进行分析。
+  subsections: []
+  tables:
+  - incident_table
+  title: 6. 异常与故障分析
+- content: 本章节提供业务优化建议。
+  subsections: []
+  tables:
+  - optimization_table
+  title: 7. 业务优化建议
+tables:
+  business_summary_table:
+    columns:
+    - 业务名称
+    - 交易量
+    - 同比增长
+    - 环比增长
+    - 可用性
+    - 平均响应时间
+    data_variable: business_summary_data
+    title: 业务概况
+  concurrent_users_table:
+    columns:
+    - 业务名称
+    - 平均并发用户数
+    - 峰值并发用户数
+    - 同比变化
+    data_variable: concurrent_users_data
+    title: 并发用户统计
+  incident_table:
+    columns:
+    - 事件ID
+    - 业务名称
+    - 事件类型
+    - 发生时间
+    - 恢复时间
+    - 影响时长
+    - 影响范围
+    - 根本原因
+    - 处理方式
+    data_variable: incident_data
+    title: 异常与故障记录
+  key_metrics_table:
+    columns:
+    - 指标名称
+    - 当前值
+    - 目标值
+    - 完成率
+    - 同比变化
+    - 状态
+    data_variable: key_metrics_data
+    title: 关键业务指标
+  optimization_table:
+    columns:
+    - 业务领域
+    - 问题描述
+    - 优化建议
+    - 预期效果
+    - 优先级
+    data_variable: optimization_data
+    title: 业务优化建议
+  response_time_table:
+    columns:
+    - 业务名称
+    - 平均响应时间(ms)
+    - 最小响应时间(ms)
+    - 最大响应时间(ms)
+    - 90%响应时间(ms)
+    - 同比变化
+    data_variable: response_time_data
+    title: 响应时间统计
+  throughput_table:
+    columns:
+    - 业务名称
+    - 平均吞吐量(TPS)
+    - 峰值吞吐量(TPS)
+    - 同比变化
+    data_variable: throughput_data
+    title: 吞吐量统计
+  transaction_stats_table:
+    columns:
+    - 业务类型
+    - 交易量
+    - 占比
+    - 同比增长
+    - 环比增长
+    data_variable: transaction_stats_data
+    title: 交易量统计
+  user_retention_table:
+    columns:
+    - 用户群体
+    - 次日留存
+    - 7日留存
+    - 15日留存
+    - 30日留存
+    - 同比变化
+    data_variable: user_retention_data
+    title: 用户留存率
+  user_stats_table:
+    columns:
+    - 用户群体
+    - 用户数
+    - 占比
+    - 人均交易次数
+    - 人均交易金额
+    - 同比变化
+    data_variable: user_stats_data
+    title: 用户统计
